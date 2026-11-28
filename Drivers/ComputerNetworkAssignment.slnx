@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DaytimeServer/DaytimeServer.vcxproj" Id="e3666745-1cb4-4843-9c84-a81559ccd97a" />
+</Solution>

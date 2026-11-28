@@ -1,0 +1,1300 @@
+;; Copyright (c) 2021,2022 Cirrus Logic, Inc and
+;; Cirrus Logic International Semiconductor Ltd.  All rights reserved.
+;;
+;; This software as well as any related documentation is furnished under
+;; license and may only be used or copied in accordance with the terms of the
+;; license.  The information in this file is furnished for informational use
+;; only, is subject to change without notice, and should not be construed as
+;; a commitment by Cirrus Logic.  Cirrus Logic assumes no responsibility or
+;; liability for any errors or inaccuracies that may appear in this document
+;; or any software that may be provided in association with this document.
+;;
+;; Except as permitted by such license, no part of this document may be
+;; reproduced, stored in a retrieval system, or transmitted in any form or by
+;; any means without the express written consent of Cirrus Logic.
+;;
+;; Warning
+;;    This software is specifically written for Cirrus Logic devices.
+;;    It may not be used with other devices.
+
+[Version]
+Signature   = "$Windows NT$"
+Class       = MEDIA
+Provider    = %ProviderName%
+ClassGUID   = {4d36e96c-e325-11ce-bfc1-08002be10318}
+DriverVer = 01/24/2023,10.0.7.53
+CatalogFile = CSHDA2.CAT
+PnpLockDown = 1
+
+[SourceDisksNames]
+222="Cirrus Driver Disk","",222
+
+[SourceDisksFiles]
+CSHDA2.sys=222
+
+[SignatureAttributes]
+CSHDA2.sys=SignatureAttributes.DRM
+
+[SignatureAttributes.DRM]
+DRMLevel=1300
+
+[SignatureAttributes.PETrust]
+PETrust=true
+
+[Manufacturer]
+%MfgName%=CIRRUS,NTamd64
+
+[CIRRUS.NTamd64]
+
+; CDB
+%HdAudioFunctionDriver.CS8409_10138409l.DeviceDesc% =HDAudio.Cirrus_CONF_0020, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10138409&REV_1001
+%HdAudioFunctionDriver.CS8409_1013091B.DeviceDesc%  =HDAudio.Cirrus_CONF_0021i, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_1013091B
+%HdAudioFunctionDriver.CS8409_1013091B.DeviceDesc%  =HDAudio.Cirrus_CONF_0021, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_1013091B
+
+; Warlock models enumerated by HDAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AD9	; Warlock N3 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810i, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADA	; Warlock N3 15 ICL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADB	; Warlock V3 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810i, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADC	; Warlock V3 15 ICL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF4	; Warlock N3 15 AMD
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF5	; Warlock V3 15 AMD
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5	; Warlock N3 15 TGL-U Nuvoton EC
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6	; Warlock V3 15 TGL-U Nuvoton EC
+
+; Warlock models enumerated by INTELAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AD9	; Warlock N3 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810i, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADA	; Warlock N3 15 ICL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADB	; Warlock V3 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810i, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADC	; Warlock V3 15 ICL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5	; Warlock N3 15 TGL-U Nuvoton EC
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2810,  INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6	; Warlock V3 15 TGL-U Nuvoton EC
+
+; Cyborg models enumerated by HDAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADF		; Cyborg N 14 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE0		; Cyborg N 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE1		; Cyborg V 14 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE2		; Cyborg V 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE9		; Cyborg N 14 AMD
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEA		; Cyborg N 15 AMD
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEB		; Cyborg V 14 AMD
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEC		; Cyborg V 15 AMD
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AED		; Cyborg N 14 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEE		; Cyborg N 15 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEF		; Cyborg V 14 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF0		; Cyborg V 15 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1C		; Cyborg N 14 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1D		; Cyborg N 15 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1E		; Cyborg V 14 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1F		; Cyborg V 15 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B30		; Cyborg N 14 TGL H35 (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B31		; Cyborg N 15 TGL H35 (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B32		; Cyborg V 14 TGL H35 (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B33		; Cyborg V 15 TGL H35 (2nd PD)
+
+; Cyborg models enumerated by INTELAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADF	; Cyborg N 14 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE0	; Cyborg N 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE1	; Cyborg V 14 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE2	; Cyborg V 15 TGL
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AED	; Cyborg N 14 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEE	; Cyborg N 15 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEF	; Cyborg V 14 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF0	; Cyborg V 15 TGL H35
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1C	; Cyborg N 14 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1D	; Cyborg N 15 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1E	; Cyborg V 14 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1F	; Cyborg V 15 TGL (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B30	; Cyborg N 14 TGL H35 (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B31	; Cyborg N 15 TGL H35 (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B32	; Cyborg V 14 TGL H35 (2nd PD)
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2820, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B33	; Cyborg V 15 TGL H35 (2nd PD)
+
+; Warlock MLK enumerated by HDAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B92		; Warlock MLK N3 15 ADL Single Mic
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B93		; Warlock MLK N3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B94		; Warlock MLK V3 15 ADL Single Mic
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B95		; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B96		; Warlock MLK V3 14 ADL Single Mic
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B97		; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB2		; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB3		; Warlock MLK V3 14 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB4		; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5		; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6		; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB8		; Warlock MLK N3 15 ADL Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB9		; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBA		; Warlock MLK V3 15 ADL Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBB		; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBC		; Warlock MLK V3 14 ADL Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBD		; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+
+; Warlock MLK enumerated by INTELAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B92	; Warlock MLK N3 15 ADL Single Mic
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B93	; Warlock MLK N3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B94	; Warlock MLK V3 15 ADL Single Mic
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B95	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B96	; Warlock MLK V3 14 ADL Single Mic
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B97	; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB2	; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB3	; Warlock MLK V3 14 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB4	; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5	; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6	; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB8	; Warlock MLK N3 15 ADL Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB9	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBA	; Warlock MLK V3 15 ADL Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBB	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2815, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBC	; Warlock MLK V3 14 ADL Single Mic Smart Amp
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBD	; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+
+; Odin models enumerated by HDAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA8		; Odin N 14 ADL-P U15/U28
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAA		; Odin N 16 ADL-P U
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAE		; Odin V 16 ADL-P U
+
+; Odin models enumerated by INTELAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA8	; Odin N 14 ADL-P U15/U28
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAA	; Odin N 16 ADL-P U
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAE	; Odin V 16 ADL-P U
+
+; Antman models enumerated by HDAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA5		; Antman N 14 Intel ADL-P U
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA6		; Antman N 16 Intel ADL-P U
+
+; Antman models enumerated by INTELAUDIO
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA5	; Antman N 14 Intel ADL-P U
+%HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc% =HDAudio.Cirrus_CONF_2825, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA6	; Antman N 16 Intel ADL-P U
+
+[DestinationDirs]
+HDAudio.Cirrus_CONF_2810.CopyList=13 ; 13=Package's DriverStore directory
+HDAudio.Cirrus_CONF_2820.CopyList=13 ; 13=Package's DriverStore directory
+HDAudio.Cirrus_CONF_2810i.CopyList=13 ; 13=Package's DriverStore directory
+
+;======================================================
+; HDAudio.Cirrus_CONF_2810
+;======================================================
+[HDAudio.Cirrus_CONF_2810.CopyList]
+CSHDA2.sys
+
+[HDAudio.Cirrus_CONF_2810.AddReg]
+HKR,,AssociatedFilters,,"wdmaud,swmidi,redbook"
+HKR,,Driver,,CSHDA2.sys
+
+;
+; For demo only, please review these power management settings for your architecture.
+;
+HKR,PowerSettings,SingleComponentMultiFxStates,3,1,0,0,0  ; Turn on multi Fx support.
+HKR,PowerSettings,ConservationIdleTime,3,3,0,0,0          ; 3 seconds for idle power management when on battery
+HKR,PowerSettings,PerformanceIdleTime,3,3,0,0,0           ; 3 seconds for idle power management when on AC power
+HKR,PowerSettings,IdlePowerState,3,3,0,0,0                ; go to D3 for idle power management
+
+HKR,Drivers,SubClasses,,"wave,midi,mixer"
+
+HKR,Drivers\wave\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\midi\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\mixer\wdmaud.drv,Driver,,wdmaud.drv
+
+HKR,Drivers\wave\wdmaud.drv,Description,,%HDAudio.Cirrus_CONF_2820.DeviceDesc%
+HKR,Drivers\midi\wdmaud.drv,Description,,%WDM_MIDI%
+HKR,Drivers\mixer\wdmaud.drv,Description,,%HDAudio.Cirrus_CONF_2820.DeviceDesc%
+
+HKR,%MEDIA_CATEGORIES%\%MicInCustomNameGUID%,Name,,%MicInCustomName%
+HKR,%MEDIA_CATEGORIES%\%MicIn2CustomNameGUID%,Name,,%MicIn2CustomName%
+HKR,%MEDIA_CATEGORIES%\%MicArray1CustomNameGUID%,Name,,%MicArray1CustomName%
+
+HKR,cs420x,LoadOffloadFilterTables,%REG_DWORD%,0x00000001
+
+;======================================================
+; HDAudio.Cirrus_CONF_2810i
+;======================================================
+[HDAudio.Cirrus_CONF_2810i.CopyList]
+CSHDA2.sys
+
+[HDAudio.Cirrus_CONF_2810i.AddReg]
+HKR,,AssociatedFilters,,"wdmaud,swmidi,redbook"
+HKR,,Driver,,CSHDA2.sys
+
+;
+; For demo only, please review these power management settings for your architecture.
+;
+HKR,PowerSettings,SingleComponentMultiFxStates,3,1,0,0,0  ; Turn on multi Fx support.
+HKR,PowerSettings,ConservationIdleTime,3,3,0,0,0          ; 3 seconds for idle power management when on battery
+HKR,PowerSettings,PerformanceIdleTime,3,3,0,0,0           ; 3 seconds for idle power management when on AC power
+HKR,PowerSettings,IdlePowerState,3,3,0,0,0                ; go to D3 for idle power management
+
+HKR,Drivers,SubClasses,,"wave,midi,mixer"
+
+HKR,Drivers\wave\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\midi\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\mixer\wdmaud.drv,Driver,,wdmaud.drv
+
+HKR,Drivers\wave\wdmaud.drv,Description,,%HDAudio.Cirrus_CONF_2820.DeviceDesc%
+HKR,Drivers\midi\wdmaud.drv,Description,,%WDM_MIDI%
+HKR,Drivers\mixer\wdmaud.drv,Description,,%HDAudio.Cirrus_CONF_2820.DeviceDesc%
+
+HKR,%MEDIA_CATEGORIES%\%MicInCustomNameGUID%,Name,,%MicInCustomName%
+HKR,%MEDIA_CATEGORIES%\%MicIn2CustomNameGUID%,Name,,%MicIn2CustomName%
+HKR,%MEDIA_CATEGORIES%\%MicArray1CustomNameGUID%,Name,,%MicArray1CustomName%
+
+;======================================================
+; HDAudio.Cirrus_CONF_2820
+;======================================================
+[HDAudio.Cirrus_CONF_2820.CopyList]
+CSHDA2.sys
+
+[HDAudio.Cirrus_CONF_2820.AddReg]
+HKR,,AssociatedFilters,,"wdmaud,swmidi,redbook"
+HKR,,Driver,,CSHDA2.sys
+
+;
+; For demo only, please review these power management settings for your architecture.
+;
+HKR,PowerSettings,SingleComponentMultiFxStates,3,1,0,0,0  ; Turn on multi Fx support.
+HKR,PowerSettings,ConservationIdleTime,3,3,0,0,0          ; 3 seconds for idle power management when on battery
+HKR,PowerSettings,PerformanceIdleTime,3,3,0,0,0           ; 3 seconds for idle power management when on AC power
+HKR,PowerSettings,IdlePowerState,3,3,0,0,0                ; go to D3 for idle power management
+
+HKR,Drivers,SubClasses,,"wave,midi,mixer"
+
+HKR,Drivers\wave\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\midi\wdmaud.drv,Driver,,wdmaud.drv
+HKR,Drivers\mixer\wdmaud.drv,Driver,,wdmaud.drv
+
+HKR,Drivers\wave\wdmaud.drv,Description,,%HDAudio.Cirrus_CONF_2820.DeviceDesc%
+HKR,Drivers\midi\wdmaud.drv,Description,,%WDM_MIDI%
+HKR,Drivers\mixer\wdmaud.drv,Description,,%HDAudio.Cirrus_CONF_2820.DeviceDesc%
+
+HKR,%MEDIA_CATEGORIES%\%MicInCustomNameGUID%,Name,,%MicInCustomName%
+HKR,%MEDIA_CATEGORIES%\%MicIn2CustomNameGUID%,Name,,%MicIn2CustomName%
+HKR,%MEDIA_CATEGORIES%\%MicArray1CustomNameGUID%,Name,,%MicArray1CustomName%
+
+HKR,cs420x,FrontMicIsArray,%REG_DWORD%,0x00000001
+HKR,cs420x,LoadOffloadFilterTables,%REG_DWORD%,0x00000001
+
+;======================================================
+; HDAudio.Cirrus_CONF_0020   CDB with TI Amp and No Keyword spotting for now.
+;======================================================
+[HDAudio.Cirrus_CONF_0020.NT]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2810i.CopyList
+AddReg=HDAudio.Cirrus_CONF_2810i.AddReg
+AddReg=HDAudio.Default_Volume_Spk_-6_0_-96, HDAudio.Default_Volume_SpkHp_-6_0_-96
+AddReg=HDAudio.Default_Volume_MicIn_18_22_-96, HDAudio.Default_Volume_MicArray1_18_22_-96
+AddReg=CONF_0020.PinConfigOverride
+AddReg=CONF_2800_DUAL_MIC.InitVerbs
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_0020.TXRX.HSD
+AddReg=CONF_0020.I2C, TAS5825.I2C
+
+[HDAudio.Cirrus_CONF_0020.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.   [eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_TopologySpeaker%, CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%, CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.  [eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_TopologySpeakerHeadphone%, CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%, CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint     [eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%, CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%, CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.   [eMicArray1Topo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%, CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%, CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint     [eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%, CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%, CIRRUS.I.TopologyMicIn2
+
+
+[HDAudio.Cirrus_CONF_0020.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+[HDAudio.Cirrus_CONF_0020.NT.HW]
+AddReg = AUDIOHW.AddReg
+
+;======================================================
+; HDAudio.Cirrus_CONF_2810   [Warlock]
+;======================================================
+[HDAudio.Cirrus_CONF_2810.NT]
+Include=ks.inf
+Include=wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2810.CopyList
+AddReg=HDAudio.Cirrus_CONF_2810.AddReg
+AddReg=HDAudio.Default_Volume_Spk_-6_0_-96, HDAudio.Default_Volume_SpkHp_-6_0_-96
+AddReg=HDAudio.Default_Volume_MicIn_28_32_-51
+AddReg=CONF_2800_SINGLE_MIC.InitVerbs
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_ESD.TXRX.HSD
+AddReg=CONF_2800.I2C
+
+[HDAudio.Cirrus_CONF_2810.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.					[eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.			[eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint			[eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.	[eMicArray1Topo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint		[eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+
+[HDAudio.Cirrus_CONF_2810.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+[HDAudio.Cirrus_CONF_2810.NT.HW]
+AddReg = AUDIOHW.AddReg
+
+;======================================================
+; HDAudio.Cirrus_CONF_2810i   [Warlock ICL]
+;======================================================
+[HDAudio.Cirrus_CONF_2810i.NT]
+Include=ks.inf
+Include=wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2810i.CopyList
+AddReg=HDAudio.Cirrus_CONF_2810i.AddReg,
+AddReg=CONF_2800_SINGLE_MIC.InitVerbs
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_ESD.TXRX.HSD
+AddReg=CONF_2800.I2C
+
+[HDAudio.Cirrus_CONF_2810i.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.					[eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.			[eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint			[eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.	[eMicArray1Topo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint		[eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+
+[HDAudio.Cirrus_CONF_2810i.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+[HDAudio.Cirrus_CONF_2810i.NT.HW]
+AddReg = AUDIOHW.AddReg
+
+;======================================================
+; HDAudio.Cirrus_CONF_2815   [Warlock MLK Single Mic]
+;======================================================
+[HDAudio.Cirrus_CONF_2815.NT]
+Include=ks.inf
+Include=wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2810.CopyList
+AddReg=HDAudio.Cirrus_CONF_2810.AddReg
+AddReg=HDAudio.Default_Volume_Spk_-6_0_-96, HDAudio.Default_Volume_SpkHp_-6_0_-96
+AddReg=HDAudio.Default_Volume_MicIn_18_22_-96, HDAudio.Default_Volume_MicArray1_18_22_-96
+AddReg=CONF_2800_SINGLE_MIC.InitVerbs
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_ESD.TXRX.HSD
+AddReg=CONF_28X5.I2C
+
+[HDAudio.Cirrus_CONF_2815.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.					[eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.			[eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint			[eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.	[eMicArray1Topo] 
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint		[eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+
+[HDAudio.Cirrus_CONF_2815.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+[HDAudio.Cirrus_CONF_2815.NT.HW]
+AddReg = AUDIOHW.AddReg
+
+;======================================================
+; HDAudio.Cirrus_CONF_2820
+;======================================================
+[HDAudio.Cirrus_CONF_2820.NT]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2820.CopyList
+AddReg=HDAudio.Cirrus_CONF_2820.AddReg
+AddReg=HDAudio.Default_Volume_Spk_-6_0_-96, HDAudio.Default_Volume_SpkHp_-6_0_-96
+AddReg=HDAudio.Default_Volume_MicIn_18_22_-96, HDAudio.Default_Volume_MicArray1_18_22_-96
+AddReg=CONF_2800_DUAL_MIC.InitVerbs
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_ESD.TXRX.HSD
+AddReg=CONF_2800.I2C
+
+[HDAudio.Cirrus_CONF_2820.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.					[eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.			[eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint			[eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.	[eMicArray1Topo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint		[eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+
+[HDAudio.Cirrus_CONF_2820.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+;======================================================
+; HDAudio.Cirrus_CONF_2825 [Warlock MLK Dual Mic, Odin, Antman]
+;======================================================
+[HDAudio.Cirrus_CONF_2825.NT]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2820.CopyList
+AddReg=HDAudio.Cirrus_CONF_2820.AddReg
+AddReg=HDAudio.Default_Volume_Spk_-6_0_-96, HDAudio.Default_Volume_SpkHp_-6_0_-96
+AddReg=HDAudio.Default_Volume_MicIn_18_22_-96, HDAudio.Default_Volume_MicArray1_18_22_-96
+AddReg=CONF_2800_DUAL_MIC.InitVerbs 
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_ESD.TXRX.HSD
+AddReg=CONF_28X5.I2C
+
+[HDAudio.Cirrus_CONF_2825.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.					[eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%,				CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%,			CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.			[eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%,	%KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%,		CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%,	%KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%,	CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint			[eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%,					CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%,				CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.	[eMicArray1Topo] 
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%,				CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%,			CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint		[eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%,				CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%,			CIRRUS.I.TopologyMicIn2
+
+[HDAudio.Cirrus_CONF_2825.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+;======================================================
+; render interfaces: speaker (internal)   [eSpeakerTopo]
+;======================================================
+[CIRRUS.I.WaveSpeaker]
+AddReg=CIRRUS.I.WaveSpeaker.AddReg
+
+[CIRRUS.I.WaveSpeaker.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.WaveSpeaker.szPname%
+
+[CIRRUS.I.TopologySpeaker]
+AddReg=CIRRUS.I.TopologySpeaker.AddReg
+
+[CIRRUS.I.TopologySpeaker.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.TopologySpeaker.szPname%
+
+HKR,EP\0,%PKEY_AudioEndpoint_Association%,,%KSNODETYPE_ANY%
+
+; The following lines opt-in to pull mode.
+HKR,EP\0,%PKEY_AudioEndpoint_Supports_EventDriven_Mode%,0x00010001,0x1
+
+;; This default volume key only works on non-offloaded endpoints, it will be ignored for offloaded endpoints.
+HKR,EP\0,%PKEY_AudioEndpoint_Default_VolumeInDb%,%REG_DWORD%,0xFFFA0000	; -6dB eSpeakerTopo
+
+;======================================================
+; render interfaces: speaker (external: headphone) [eHeadphoneTopo]
+;======================================================
+[CIRRUS.I.WaveSpeakerHeadphone]
+AddReg=CIRRUS.I.WaveSpeakerHeadphone.AddReg
+
+[CIRRUS.I.WaveSpeakerHeadphone.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.WaveSpeakerHeadphone.szPname%
+
+[CIRRUS.I.TopologySpeakerHeadphone]
+AddReg=CIRRUS.I.TopologySpeakerHeadphone.AddReg
+
+[CIRRUS.I.TopologySpeakerHeadphone.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.TopologySpeakerHeadphone.szPname%
+
+; The following lines opt-in to pull mode.
+HKR,EP\0,%PKEY_AudioEndpoint_Association%,,%KSNODETYPE_ANY%
+HKR,EP\0,%PKEY_AudioEndpoint_Supports_EventDriven_Mode%,0x00010001,0x1
+
+;; This default volume key only works on non-offloaded endpoints, it will be ignored for offloaded endpoints.
+HKR,EP\0,%PKEY_AudioEndpoint_Default_VolumeInDb%,%REG_DWORD%,0xFFFA0000  ;-6dB   eHeadphoneTopo
+
+;======================================================
+; capture interfaces: mic in (front, non-array)  [eMicInTopo]
+;======================================================
+[CIRRUS.I.WaveMicIn]
+AddReg=CIRRUS.I.WaveMicIn.AddReg
+[CIRRUS.I.WaveMicIn.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.WaveMicIn.szPname%
+
+[CIRRUS.I.TopologyMicIn]
+AddReg=CIRRUS.I.TopologyMicIn.AddReg
+
+[CIRRUS.I.TopologyMicIn.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.TopologyMicIn.szPname%
+
+; The following lines opt-in to pull mode.
+HKR,EP\0,%PKEY_AudioEndpoint_Association%,,%KSNODETYPE_ANY%
+HKR,EP\0,%PKEY_AudioEndpoint_Supports_EventDriven_Mode%,0x00010001,0x1
+
+;; This default volume key only works on non-offloaded endpoints, so commented out for now
+HKR,EP\0,%PKEY_AudioEndpoint_Default_VolumeInDb%,%REG_DWORD%,0x00120000  ; 18dB eMicInTopo
+
+;======================================================
+; capture interfaces: mic array (front)  [eMicArray1Topo]
+;======================================================
+[CIRRUS.I.WaveMicArray1]
+AddReg=CIRRUS.I.WaveMicArray1.AddReg
+[CIRRUS.I.WaveMicArray1.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.WaveMicArray1.szPname%
+
+[CIRRUS.I.TopologyMicArray1]
+AddReg=CIRRUS.I.TopologyMicArray1.AddReg
+AddReg=MsApoFxProxyEFX.I.Association0.AddReg
+
+[CIRRUS.I.TopologyMicArray1.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.TopologyMicArray1.szPname%
+
+HKR,EP\0,%PKEY_AudioEndpoint_Association%,,%KSNODETYPE_ANY%
+HKR,FX\0,%PKEY_FX_Association%,,%KSNODETYPE_ANY%
+
+; The following lines opt-in to pull mode.
+HKR,EP\0,%PKEY_AudioEndpoint_Supports_EventDriven_Mode%,0x00010001,0x1
+;; This default volume key only works on non-offloaded endpoints, so commented out for now
+HKR,EP\0,%PKEY_AudioEndpoint_Default_VolumeInDb%,%REG_DWORD%,0x00120000 ; +18 dB   eMicArray1Topo
+
+
+;======================================================
+; capture interfaces: (headset in)  [eHSMicInTopo]
+;======================================================
+[CIRRUS.I.WaveMicIn2]
+AddReg=CIRRUS.I.WaveMicIn2.AddReg
+[CIRRUS.I.WaveMicIn2.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.WaveMicIn2.szPname%
+
+[CIRRUS.I.TopologyMicIn2]
+AddReg=CIRRUS.I.TopologyMicIn2.AddReg
+[CIRRUS.I.TopologyMicIn2.AddReg]
+HKR,,CLSID,,%Proxy.CLSID%
+HKR,,FriendlyName,,%CIRRUS.TopologyMicIn2.szPname%
+; The following lines opt-in to pull mode.
+HKR,EP\0,%PKEY_AudioEndpoint_Association%,,%KSNODETYPE_ANY%
+HKR,EP\0,%PKEY_AudioEndpoint_Supports_EventDriven_Mode%,0x00010001,0x1
+;; This default volume key only works on non-offloaded endpoints, so commented out for now
+HKR,EP\0,%PKEY_AudioEndpoint_Default_VolumeInDb%,%REG_DWORD%,0xA0000 ; +10 dB    eHSMicInTopo
+
+;======================================================
+; MsApoFxProxy APO registry
+;======================================================
+;;[MsApoFxProxy.I.Association0.AddReg]
+;;HKR,FX\0,%PKEY_FX_Association%,,%KSNODETYPE_ANY%
+;;HKR,FX\0,%PKEY_FX_EndpointEffectClsid%,,%FX_DISCOVER_EFFECTS_APO_CLSID%
+
+[MsApoFxProxyEFX.I.Association0.AddReg]
+HKR,FX\0,%PKEY_FX_Association%,,%KSNODETYPE_ANY%
+HKR,FX\0,%PKEY_FX_KeywordDetector_ModeEffectClsid%,,%FX_DISCOVER_EFFECTS_APO_CLSID%
+;;HKR,"EP\\0", %PKEY_AudioEngine_OEMPeriod%, %REG_BINARY%, 41,00,63,00,08,00,00,00,80,38,01,00,00,00,00,00
+
+
+[Cirrus_HDAudio_Service_Inst]
+DisplayName=%CIRRUS_HDAudio.SvcDesc%
+ServiceType=1
+StartType=3
+ErrorControl=1
+ServiceBinary=%13%\CSHDA2.sys
+
+[HDAudio.Cirrus_CONF_2820.NT.HW]
+AddReg = AUDIOHW.AddReg
+
+[AUDIOHW.AddReg]
+; FILE_DEVICE_SOUND
+HKR,,DeviceType,0x10001,0x0000001D
+; SDDL_DEVOBJ_SYS_ALL_ADM_RWX_WORLD_RWX_RES_RWX
+HKR,,Security,,"D:P(A;;GA;;;SY)(A;;GRGWGX;;;BA)(A;;GRGWGX;;;WD)(A;;GRGWGX;;;RC)"
+
+
+;======================================================
+; WDF
+;======================================================
+[HDAudio.Cirrus_CONF_0020.NT.Wdf]
+KmdfService = Cirrus_HDAudio, HDAudio.Cirrus_CONF_WdfSect
+
+[HDAudio.Cirrus_CONF_2810.NT.Wdf]
+KmdfService = Cirrus_HDAudio, HDAudio.Cirrus_CONF_WdfSect
+
+[HDAudio.Cirrus_CONF_2810i.NT.Wdf]
+KmdfService = Cirrus_HDAudio, HDAudio.Cirrus_CONF_WdfSect
+
+[HDAudio.Cirrus_CONF_2820.NT.Wdf]
+KmdfService = Cirrus_HDAudio, HDAudio.Cirrus_CONF_WdfSect
+
+[HDAudio.Cirrus_CONF_WdfSect]
+KmdfLibraryVersion = 1.15
+
+;; Default volumes used by the different products.
+[HDAudio.Default_Volume_Spk_-6_0_-96]
+;; eSpeakerDevice - These defaults are for offloaded endpoints.  These are ignored on non offloaded endpoints.
+HKR,DefaultVolumeLevels\DT00,Default,%REG_DWORD%,0xFFFA0000       ; -6dB
+HKR,DefaultVolumeLevels\DT00,DefaultSet,%REG_DWORD%,0x00000001    ; TRUE
+HKR,DefaultVolumeLevels\DT00,Maximum,%REG_DWORD%,0x00000000       ; 0dB
+HKR,DefaultVolumeLevels\DT00,Minimum,%REG_DWORD%,0xFFA00000       ; -96dB
+
+[HDAudio.Default_Volume_SpkHp_-6_0_-96]
+;; eSpeakerHpDevice - These defaults are for offloaded endpoints.  These are ignored on non offloaded endpoints.
+HKR,DefaultVolumeLevels\DT01,Default,%REG_DWORD%,0xFFFA0000       ; -6dB
+HKR,DefaultVolumeLevels\DT01,DefaultSet,%REG_DWORD%,0x00000001    ; TRUE
+HKR,DefaultVolumeLevels\DT01,Maximum,%REG_DWORD%,0x00000000       ; 0dB
+HKR,DefaultVolumeLevels\DT01,Minimum,%REG_DWORD%,0xFFA00000       ; -96dB
+
+[HDAudio.Default_Volume_MicIn_18_22_-96]
+;; eMicInDevice - These defaults are for offloaded endpoints.  These are ignored on non offloaded endpoints.
+HKR,DefaultVolumeLevels\DT03,Default,%REG_DWORD%,0x00120000       ; 18dB
+HKR,DefaultVolumeLevels\DT03,DefaultSet,%REG_DWORD%,0x00000001    ; TRUE
+HKR,DefaultVolumeLevels\DT03,Maximum,%REG_DWORD%,0x00160000       ; 22dB
+HKR,DefaultVolumeLevels\DT03,Minimum,%REG_DWORD%,0xFFA00000       ; -96dB
+
+[HDAudio.Default_Volume_MicIn_28_32_-51]
+;; eMicInDevice - These defaults are for offloaded endpoints.  These are ignored on non offloaded endpoints.
+HKR,DefaultVolumeLevels\DT03,Default,%REG_DWORD%,0x001C0000       ; 28dB
+HKR,DefaultVolumeLevels\DT03,DefaultSet,%REG_DWORD%,0x00000001    ; TRUE
+HKR,DefaultVolumeLevels\DT03,Maximum,%REG_DWORD%,0x00200000       ; 32dB
+HKR,DefaultVolumeLevels\DT03,Minimum,%REG_DWORD%,0xFFCD0000       ; -51dB
+
+[HDAudio.Default_Volume_MicArray1_18_22_-96]
+;; eMicArrayDevice1 - These defaults are for offloaded endpoints.  These are ignored on non offloaded endpoints.
+HKR,DefaultVolumeLevels\DT05,Default,%REG_DWORD%,0x00120000       ; 18dB
+HKR,DefaultVolumeLevels\DT05,DefaultSet,%REG_DWORD%,0x00000001    ; TRUE
+HKR,DefaultVolumeLevels\DT05,Maximum,%REG_DWORD%,0x00160000       ; 22dB
+HKR,DefaultVolumeLevels\DT05,Minimum,%REG_DWORD%,0xFFA00000       ; -96dB
+
+;; Dell Warlock: PinConfigOverride, mono DMIC, 1 Vrms HP out, HSBIAS clamp disable
+[CONF_2800_SINGLE_MIC.InitVerbs]
+HKR,cs420x,InitVerbs,		%REG_BINARY%,\			;
+  00,05,17,00,\							; AFG: PS-Set = D0
+  01,03,77,04,\							; VPW: proc on
+  00,00,75,04,  08,B0,74,04,\					; CIR=00h, coeff=B008h (+PLL1/2_EN, +I2C_EN)
+  01,00,75,04,  02,00,74,04,\					; CIR=01h, coeff=0002h (ASP1/2_EN = 0, ASP1_STP = 1)
+  02,00,75,04,  80,0A,74,04,\					; CIR=02h, coeff=0A80h (ASP1/2_BUS_IDLE = 10, +GPIO_I2C)
+  19,00,75,04,  00,08,74,04,\					; CIR=19h, coeff=0800h (ASP1.A: TX.LAP = 0, TX.LSZ = 24 bits, TX.LCS = 0)
+  1A,00,75,04,  20,08,74,04,\					; CIR=1Ah, coeff=0820h (ASP1.A: TX.RAP = 0, TX.RSZ = 24 bits, TX.RCS = 32)
+  29,00,75,04,  00,08,74,04,\					; CIR=29h, coeff=0800h (ASP2.A: TX.LAP = 0, TX.LSZ = 24 bits, TX.LCS = 0)
+  2A,00,75,04,  00,28,74,04,\					; CIR=2Ah, coeff=2800h (ASP2.A: TX.RAP = 1, TX.RSZ = 24 bits, TX.RCS = 0)
+  39,00,75,04,  00,08,74,04,\					; CIR=39h, coeff=0800h (ASP1.A: RX.LAP = 0, RX.LSZ = 24 bits, RX.LCS = 0)
+  3A,00,75,04,  00,08,74,04,\					; CIR=3Ah, coeff=0800h (ASP1.A: RX.RAP = 0, RX.RSZ = 24 bits, RX.RCS = 0)
+  03,00,75,04,  00,80,74,04,\					; CIR=03h, coeff=8000h (ASP1: LCHI = 00h)
+  04,00,75,04,  FF,28,74,04,\					; CIR=04h, coeff=28FFh (ASP1: MC/SC_SRCSEL = PLL1, LCPR = FFh)
+  05,00,75,04,  62,00,74,04,\					; CIR=05h, coeff=0062h (ASP1: MCEN = 0, FSD = 011, SCPOL_IN/OUT = 0, SCDIV = 1:4)
+  06,00,75,04,  1F,80,74,04,\					; CIR=06h, coeff=801Fh (ASP2: LCHI = 1Fh)
+  07,00,75,04,  3F,28,74,04,\					; CIR=07h, coeff=283Fh (ASP2: MC/SC_SRCSEL = PLL1, LCPR = 3Fh)
+  08,00,75,04,  5C,80,74,04,\					; CIR=08h, coeff=805Ch (ASP2: 5050 = 1, MCEN = 0, FSD = 010, SCPOL_IN/OUT = 1, SCDIV = 1:16)
+  09,00,75,04,  23,00,74,04,\					; CIR=09h, coeff=0023h (DMIC1_MO = 10b, DMIC1/2_SR = 1)
+  0A,00,75,04,  00,00,74,04,\					; CIR=0Ah, coeff=0000h (ASP1/2_BEEP = 0)
+  01,00,75,04,  62,00,74,04,\					; CIR=01h, coeff=0062h (ASP1/2_EN = 1, ASP1_STP = 1)
+  00,00,75,04,  08,90,74,04,\					; CIR=00h, coeff=9008h (-PLL2_EN)
+  68,00,75,04,  00,00,74,04,\					; CIR=68h, coeff=0000h (TX2.A: pre-scale att. = 0 dB)
+  82,00,75,04,  01,FC,74,04,\					; CIR=82h, coeff=FC01h (ASP1/2_xxx_EN = 1, ASP1/2_MCLK_EN = 0, DMIC1_SCL_EN = 1)
+  C0,00,75,04,  99,99,74,04,\					; CIR=C0h, coeff=9999h (test mode on)
+  C5,00,75,04,  00,00,74,04,\					; CIR=C5h, coeff=0000h [0004h] (GPIO hysteresis = 30 us)
+  C0,00,75,04,  00,00,74,04					; CIR=C0h, coeff=0000h (test mode off)
+; Uncomment the following for devices which have the old TI AMP without attenuation to protect the speakers.
+;  65,00,75,04,  00,40,74,04,\					; EQ_SEL = 1								WORKING -- REMOVE -- ATTENUATE OUTPUT FOR SPEAKER PROTECTION
+;  64,00,75,04,  00,40,74,04,   10,40,74,04,\    ; EQ_ACC = 1, EQ2_EN = 0001b
+;  63,00,75,04,  00,20,74,04,   00,c0,74,04,\    ;write bank 1 b0
+;  63,00,75,04,  00,00,74,04,   00,c1,74,04,\    ;write bank 1 b2
+;  63,00,75,04,  00,00,74,04,   00,c2,74,04,\    ;write bank 1 b1
+;  63,00,75,04,  00,00,74,04,   00,c3,74,04,\    ;write bank 1 a2
+;  63,00,75,04,  00,00,74,04,   00,c4,74,04,\    ;write bank 1 a1
+;  63,00,75,04,  00,20,74,04,   00,c5,74,04,\    ;write bank 2 b0
+;  63,00,75,04,  00,00,74,04,   00,c6,74,04,\    ;write bank 2 b2
+;  63,00,75,04,  00,00,74,04,   00,c7,74,04,\    ;write bank 2 b1
+;  63,00,75,04,  00,00,74,04,   00,c8,74,04,\    ;write bank 2 a2
+;  63,00,75,04,  00,00,74,04,   00,c9,74,04,\    ;write bank 2 a1
+;  64,00,75,04,  00,00,74,04,\                   ; EQ_ACC = 0
+;  68,00,75,04,  FF,FF,74,04,\                   ; EQ2_ATEN0 = -15 dB (all channels)
+;  65,00,75,04,  10,00,74,04					 ; EQ2_EN                                    WORKING -- REMOVE -- END OF SPEAKER PROTECTION ATTENUATION
+
+[CONF_2800_DUAL_MIC.InitVerbs]
+HKR,cs420x,InitVerbs,		%REG_BINARY%,\			;
+  00,05,17,00,\							; AFG: PS-Set = D0
+  01,03,77,04,\							; VPW: proc on
+  00,00,75,04,  08,B0,74,04,\					; CIR=00h, coeff=B008h (+PLL1/2_EN, +I2C_EN)
+  01,00,75,04,  02,00,74,04,\					; CIR=01h, coeff=0002h (ASP1/2_EN = 0, ASP1_STP = 1)
+  02,00,75,04,  80,0A,74,04,\					; CIR=02h, coeff=0A80h (ASP1/2_BUS_IDLE = 10, +GPIO_I2C)
+  19,00,75,04,  00,08,74,04,\					; CIR=19h, coeff=0800h (ASP1.A: TX.LAP = 0, TX.LSZ = 24 bits, TX.LCS = 0)
+  1A,00,75,04,  20,08,74,04,\					; CIR=1Ah, coeff=0820h (ASP1.A: TX.RAP = 0, TX.RSZ = 24 bits, TX.RCS = 32)
+  29,00,75,04,  00,08,74,04,\					; CIR=29h, coeff=0800h (ASP2.A: TX.LAP = 0, TX.LSZ = 24 bits, TX.LCS = 0)
+  2A,00,75,04,  00,28,74,04,\					; CIR=2Ah, coeff=2800h (ASP2.A: TX.RAP = 1, TX.RSZ = 24 bits, TX.RCS = 0)
+  39,00,75,04,  00,08,74,04,\					; CIR=39h, coeff=0800h (ASP1.A: RX.LAP = 0, RX.LSZ = 24 bits, RX.LCS = 0)
+  3A,00,75,04,  00,08,74,04,\					; CIR=3Ah, coeff=0800h (ASP1.A: RX.RAP = 0, RX.RSZ = 24 bits, RX.RCS = 0)
+  03,00,75,04,  00,80,74,04,\					; CIR=03h, coeff=8000h (ASP1: LCHI = 00h)
+  04,00,75,04,  FF,28,74,04,\					; CIR=04h, coeff=28FFh (ASP1: MC/SC_SRCSEL = PLL1, LCPR = FFh)
+  05,00,75,04,  62,00,74,04,\					; CIR=05h, coeff=0062h (ASP1: MCEN = 0, FSD = 011, SCPOL_IN/OUT = 0, SCDIV = 1:4)
+  06,00,75,04,  1F,80,74,04,\					; CIR=06h, coeff=801Fh (ASP2: LCHI = 1Fh)
+  07,00,75,04,  3F,28,74,04,\					; CIR=07h, coeff=283Fh (ASP2: MC/SC_SRCSEL = PLL1, LCPR = 3Fh)
+  08,00,75,04,  5C,80,74,04,\					; CIR=08h, coeff=805Ch (ASP2: 5050 = 1, MCEN = 0, FSD = 010, SCPOL_IN/OUT = 1, SCDIV = 1:16)
+  09,00,75,04,  03,00,74,04,\					; CIR=09h, coeff=0003h (DMIC1/2_SR = 1)
+  0A,00,75,04,  00,00,74,04,\					; CIR=0Ah, coeff=0000h (ASP1/2_BEEP = 0)
+  01,00,75,04,  62,00,74,04,\					; CIR=01h, coeff=0062h (ASP1/2_EN = 1, ASP1_STP = 1)
+  00,00,75,04,  08,90,74,04,\					; CIR=00h, coeff=9008h (-PLL2_EN)
+  68,00,75,04,  00,00,74,04,\					; CIR=68h, coeff=0000h (TX2.A: pre-scale att. = 0 dB)
+  82,00,75,04,  01,FC,74,04,\					; CIR=82h, coeff=FC01h (ASP1/2_xxx_EN = 1, ASP1/2_MCLK_EN = 0, DMIC1_SCL_EN = 1)
+  C0,00,75,04,  99,99,74,04,\					; CIR=C0h, coeff=9999h (test mode on)
+  C5,00,75,04,  00,00,74,04,\					; CIR=C5h, coeff=0000h [0004h] (GPIO hysteresis = 30 us)
+  C0,00,75,04,  00,00,74,04					; CIR=C0h, coeff=0000h (test mode off)
+; Uncomment the following for devices which have the old TI AMP without attenuation to protect the speakers.
+;  65,00,75,04,  00,40,74,04,\					; EQ_SEL = 1								WORKING -- REMOVE -- ATTENUATE OUTPUT FOR SPEAKER PROTECTION
+;  64,00,75,04,  00,40,74,04,   10,40,74,04,\    ; EQ_ACC = 1, EQ2_EN = 0001b
+;  63,00,75,04,  00,20,74,04,   00,c0,74,04,\    ;write bank 1 b0
+;  63,00,75,04,  00,00,74,04,   00,c1,74,04,\    ;write bank 1 b2
+;  63,00,75,04,  00,00,74,04,   00,c2,74,04,\    ;write bank 1 b1
+;  63,00,75,04,  00,00,74,04,   00,c3,74,04,\    ;write bank 1 a2
+;  63,00,75,04,  00,00,74,04,   00,c4,74,04,\    ;write bank 1 a1
+;  63,00,75,04,  00,20,74,04,   00,c5,74,04,\    ;write bank 2 b0
+;  63,00,75,04,  00,00,74,04,   00,c6,74,04,\    ;write bank 2 b2
+;  63,00,75,04,  00,00,74,04,   00,c7,74,04,\    ;write bank 2 b1
+;  63,00,75,04,  00,00,74,04,   00,c8,74,04,\    ;write bank 2 a2
+;  63,00,75,04,  00,00,74,04,   00,c9,74,04,\    ;write bank 2 a1
+;  64,00,75,04,  00,00,74,04,\                   ; EQ_ACC = 0
+;  68,00,75,04,  FF,FF,74,04,\                   ; EQ2_ATEN0 = -15 dB (all channels)
+;  65,00,75,04,  10,00,74,04					 ; EQ2_EN                                    WORKING -- REMOVE -- END OF SPEAKER PROTECTION ATTENUATION
+
+[Settings8409CommonFixes]
+HKR,cs420x,ExitVerbs,		%REG_BINARY%,\			;
+  00,05,17,00,\							        ; AFG: PS-Set = D0
+  01,00,75,04,  00,00,74,04,\					; CIR=01h, coeff=0000h (ASP1/2_EN = 0)
+  82,00,75,04,  00,00,74,04,\					; CIR=82h, coeff=0000h (ASP1/2_xxx_EN = 0, DMIC1/2_SCL_EN = 0)
+  03,00,75,04,  00,80,74,04,\					; CIR=03h, coeff=8000h (ASP1: LCHI = 00h)
+  04,00,75,04,  01,28,74,04,\					; CIR=04h, coeff=2801h (ASP1: MC/SC_SRCSEL = PLL1, LCPR = 01h)
+  06,00,75,04,  00,80,74,04,\					; CIR=06h, coeff=8000h (ASP2: LCHI = 00h)
+  07,00,75,04,  01,28,74,04,\					; CIR=07h, coeff=2801h (ASP2: MC/SC_SRCSEL = PLL1, LCPR = 01h)
+  65,00,75,04,  00,00,74,04,\					; CIR=65h, coeff=0000h (EQ1/2_EN = 0000)
+  00,03,77,04,\							        ; VPW: proc off
+  03,05,17,00
+
+[CONF_2800.TXRX.HSD]
+HKR,cs420x,n24JackDetectL42,	%REG_DWORD%,	0x00083290	; TX1.A: HP jack detect with 500 ms debounce on TS (addr=90h)
+HKR,cs420x,n34HSTypeDetectL42,	%REG_DWORD%,	0x1214C390	; RX1.A: HS type detect with all sub-features (addr=90h), Android button detect, and HS bias sense
+
+[CONF_2800.Gpio]
+								; GPIO0 is mute input from EC (not supported)
+								; GPIO1 is output to amp PDN# (not supported)
+								; GPIO2 is beep input from EC (not supported)
+HKR,cs420x,Gpio3WakeCfg,	%REG_BINARY%,   01,90		; GPIO3 is an input (from CS42L42 WAKE#) I2C address 0x90
+HKR,CS420x,Gpio4IrqCfg,		%REG_BINARY%,   01,90		; GPIO4 is an input (from CS42L42 INT#) I2C address 0x90
+HKR,cs420x,Gpio5ExtAmpCfg,	%REG_BINARY%,	01,00,04,01	; GPIO5 is an output reset once a power up (CS42L42 RESET#)
+
+;; Configuration for products which require -6db gain for the Reed HP out, instead of 0db as done in CONF_28x5.I2C.
+[CONF_2800.I2C]
+HKR,cs420x,I2CSpeedMode,		%REG_DWORD%,	01
+HKR,cs420x,I2CSlave90Config,	%REG_DWORD%,	0x41002090	; sa7p, INT# via GPIO4
+
+HKR,cs420x,InitI2C,		%REG_BINARY%,	01,90,3B,00,10,10,B0,00,1D,01,01,02,06,00,11,07,01,00,10,09,02,07,03,\
+						   00,12,01,00,08,13,05,FF,06,00,07,20,02,0D,00,2A,02,02,03,00,04,00,05,02,06,00,07,20,08,02,09,00,0A,80,0B,02,0C,00,0D,A0,01,0C,\
+						   00,29,02,01,03,02,04,00,05,00,01,01,00,11,01,0A,02,84,00,23,01,00,03,00,02,3F,00,20,01,03,\
+						   00,1B,75,B6,73,C2,70,03,00,11,29,01,21,F3,03,20,05,00,12,00,13,80,00,1C,03,C0
+
+HKR,cs420x,n02StreamStartI2C,	%REG_BINARY%,	01,90,02,00,11,01,02
+HKR,cs420x,n02StreamStopI2C,	%REG_BINARY%,	01,90,02,00,11,01,0A
+
+HKR,cs420x,n12StreamStartI2C,	%REG_BINARY%,	01,90,03,00,1D,03,06,01,01
+
+;; Configuration for products which require 0db gain for the Reed HP out, instead of -6db as done in CONF_2800.I2C.
+;; The only change is in InitI2C.
+[CONF_28X5.I2C]
+HKR,cs420x,I2CSpeedMode,		%REG_DWORD%,	01
+HKR,cs420x,I2CSlave90Config,	%REG_DWORD%,	0x41002090	; sa7p, INT# via GPIO4
+
+HKR,cs420x,InitI2C,		%REG_BINARY%,	01,90,3B,00,10,10,B0,00,1D,01,01,02,06,00,11,07,01,00,10,09,02,07,03,\
+						   00,12,01,00,08,13,05,FF,06,00,07,20,02,0D,00,2A,02,02,03,00,04,00,05,02,06,00,07,20,08,02,09,00,0A,80,0B,02,0C,00,0D,A0,01,0C,\
+						   00,29,02,01,03,02,04,00,05,00,01,01,00,11,01,0A,02,84,00,23,01,00,03,00,02,3F,00,20,01,01,\
+						   00,1B,75,B6,73,C2,70,03,00,11,29,01,21,F3,03,20,05,00,12,00,13,80,00,1C,03,C0
+
+HKR,cs420x,n02StreamStartI2C,	%REG_BINARY%,	01,90,02,00,11,01,02
+HKR,cs420x,n02StreamStopI2C,	%REG_BINARY%,	01,90,02,00,11,01,0A
+
+HKR,cs420x,n12StreamStartI2C,	%REG_BINARY%,	01,90,03,00,1D,03,06,01,01
+
+[CONF_ESD.TXRX.HSD]
+HKR,cs420x,n24JackDetectL42,	%REG_DWORD%,	0x00083290	; TX1.A: HP jack detect with 500 ms debounce on TS (addr=90h)
+HKR,cs420x,n34HSTypeDetectL42,	%REG_DWORD%,	0x12148390	; RX1.A: HS type detect with all sub-features (addr=90h), Android button detect, HS bias sense disabled for ESD.
+
+
+[CONF_0020.TXRX.HSD]
+HKR,cs420x,n24JackDetectL42,	%REG_DWORD%,	0x00483290	; TX1.A: HP jack detect with inverted tip sense and 500 ms debounce on TS (addr=90h)
+HKR,cs420x,n34HSTypeDetectL42,	%REG_DWORD%,	0x1214C390	; RX1.A: HS type detect with all sub-features (addr=90h), Android button detect, and HS bias sense
+
+[CONF_0020.I2C]
+HKR,cs420x,I2CSpeedMode,		%REG_DWORD%,	01
+HKR,cs420x,I2CSlave90Config,	%REG_DWORD%,	0x41002090	; sa7p, INT# via GPIO4
+
+; Inverted tip sense for the CDB
+HKR,cs420x,InitI2C,		%REG_BINARY%,	01,90,3B,00,10,10,B0,00,1D,01,01,02,06,00,11,07,01,00,10,09,02,07,03,\  ; Start of Reed
+										00,12,01,00,08,13,05,FF,06,00,07,20,02,0D,00,2A,02,02,03,00,04,00,05,02,06,00,07,20,08,02,09,00,0A,80,0B,02,0C,00,0D,A0,01,0C,\
+										00,29,02,01,03,02,04,00,05,00,01,01,00,11,01,0A,02,84,00,23,01,00,03,00,02,3F,00,20,01,01,\
+										00,1B,75,B6,73,C2,70,03,00,11,29,01,21,F3,03,20,05,00,12,00,13,80,00,1C,03,C0,\
+										01,98,0C,00,00,7f,00,03,02,01,11,00,00,7f,00,46,11,00,00,02,00,54,00,29,7c,03,02,\	; Start of TI Amplifier with 0 dB gain
+										FF,88,13,00,00,\ ; Delay 5ms (0x1380 - data is little endian)
+										01,98,10,00,00,29,00,00,00,7f,00,7d,11,7e,ff,00,01,51,05,00,02,19,80,00,00,7f,00,03,03,00,00,7f,00,78,80
+
+HKR,cs420x,n02StreamStartI2C,	%REG_BINARY%,	01,90,02,00,11,01,02
+HKR,cs420x,n02StreamStopI2C,	%REG_BINARY%,	01,90,02,00,11,01,0A
+
+HKR,cs420x,n12StreamStartI2C,	%REG_BINARY%,	01,90,03,00,1D,03,06,01,01
+
+[CONF_0020.PinConfigOverride]
+;; pin config overrides for CONF_0019/0020 (HP, HS, SPKR, DM1)
+
+;;							                            PCON	LOC		DD	CTYP	COL	ASSN	SEQ
+HKR,cs420x,n24PinConfig,   %REG_DWORD%, 0x042120F0   ;; TX1.A:	jack	prim/right	HP	1/8"	gray	Fh	0h
+HKR,cs420x,n34PinConfig,   %REG_DWORD%, 0x04A12050   ;; RX1.A:	jack	prim/right	MI	1/8"	gray	5h	0h
+HKR,cs420x,n2CPinConfig,   %REG_DWORD%, 0x901700F0   ;; TX2.A:	fixed	int		    SPKR	ana	unkn	Fh	0h
+HKR,cs420x,n44PinConfig,   %REG_DWORD%, 0x90A60090   ;; DM1:	fixed	int	    	MI	    dig	unkn	9h	0h
+
+[TAS5825.I2C]
+HKR,cs420x,I2CSlave98Config,	%REG_DWORD%,	0x00000098      ; sa7
+
+;======================================================
+; HDAudio.Cirrus_CONF_0021   CDB with Cirrus Amp and No Keyword spotting for now.
+;======================================================
+[HDAudio.Cirrus_CONF_0021.NT]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2810.CopyList
+AddReg=HDAudio.Cirrus_CONF_2810.AddReg
+AddReg=CONF_0020.PinConfigOverride
+AddReg=CONF_2800_DUAL_MIC.InitVerbs
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_0020.TXRX.HSD
+AddReg=CONF_0020.I2C, TAS5825.I2C
+AddReg=CONF_0021.ExtAmpConnection
+
+[HDAudio.Cirrus_CONF_0021.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.   [eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_TopologySpeaker%, CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%, CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.  [eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_TopologySpeakerHeadphone%, CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%, CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint     [eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%, CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%, CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.   [eMicArray1Topo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%, CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%, CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint     [eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%, CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%, CIRRUS.I.TopologyMicIn2
+
+[HDAudio.Cirrus_CONF_0021.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+[HDAudio.Cirrus_CONF_0021.NT.HW]
+AddReg = AUDIOHW.AddReg
+
+[CONF_0021.ExtAmpConnection]
+;; external amplifier is connected to following pins for CDB35L51-FOUR (HP, HS, SPKR, DM1)
+HKR,cs420x,n0AExtAmpConn, %REG_BINARY%, 0x01         ;; external amplifier connected to this pin
+
+;======================================================
+; HDAudio.Cirrus_CONF_0021i   CDB with Cirrus Amp and No Keyword spotting for now.
+;======================================================
+[HDAudio.Cirrus_CONF_0021i.NT]
+Include=ks.inf,wdmaudio.inf
+Needs=KS.Registration
+Needs=WDMAUDIO.Registration
+Needs=MsApoFxProxy.Registration
+CopyFiles=HDAudio.Cirrus_CONF_2810i.CopyList
+AddReg=HDAudio.Cirrus_CONF_2810i.AddReg
+AddReg=CONF_0020.PinConfigOverride
+AddReg=CONF_2800_DUAL_MIC.InitVerbs
+AddReg=Settings8409CommonFixes
+AddReg=CONF_2800.Gpio, CONF_0020.TXRX.HSD
+AddReg=CONF_0020.I2C, TAS5825.I2C
+AddReg=CONF_0021.ExtAmpConnection
+
+[HDAudio.Cirrus_CONF_0021i.NT.Interfaces]
+;
+; Interfaces for speaker (internal) render endpoint.   [eSpeakerTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_RENDER%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeaker%, CIRRUS.I.WaveSpeaker
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_TopologySpeaker%, CIRRUS.I.TopologySpeaker
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeaker%, CIRRUS.I.TopologySpeaker
+;
+; Interfaces for speaker (external: headphone) render endpoint.  [eHeadphoneTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_RENDER%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveSpeakerHeadphone%, CIRRUS.I.WaveSpeakerHeadphone
+AddInterface=%KSCATEGORY_AUDIO%, %KSNAME_TopologySpeakerHeadphone%, CIRRUS.I.TopologySpeakerHeadphone
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologySpeakerHeadphone%, CIRRUS.I.TopologySpeakerHeadphone
+;
+; Interfaces for microphone (front, non-array) capture endpoint     [eMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn%, CIRRUS.I.WaveMicIn
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn%, CIRRUS.I.TopologyMicIn
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn%, CIRRUS.I.TopologyMicIn
+;
+; Interfaces for microphone array 1 (front, array) capture endpoint.   [eMicArray1Topo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicArray1%, CIRRUS.I.WaveMicArray1
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicArray1%, CIRRUS.I.TopologyMicArray1
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicArray1%, CIRRUS.I.TopologyMicArray1
+;
+; Interfaces for microphone (external: headphone) capture endpoint     [eHSMicInTopo]
+;
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_REALTIME%, %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_CAPTURE%,  %KSNAME_WaveMicIn2%, CIRRUS.I.WaveMicIn2
+AddInterface=%KSCATEGORY_AUDIO%,    %KSNAME_TopologyMicIn2%, CIRRUS.I.TopologyMicIn2
+AddInterface=%KSCATEGORY_TOPOLOGY%, %KSNAME_TopologyMicIn2%, CIRRUS.I.TopologyMicIn2
+
+[HDAudio.Cirrus_CONF_0021i.NT.Services]
+AddService=Cirrus_HDAudio,0x00000002,Cirrus_HDAudio_Service_Inst
+
+[HDAudio.Cirrus_CONF_0021i.NT.HW]
+AddReg = AUDIOHW.AddReg
+
+;======================================================
+; COMMON
+;======================================================
+[Strings]
+
+;Non-localizable
+
+
+KSNAME_WaveSpeaker="WaveSpeaker"
+KSNAME_TopologySpeaker="TopologySpeaker"
+
+KSNAME_WaveSpeakerHeadphone="WaveSpeakerHeadphone"
+KSNAME_TopologySpeakerHeadphone="TopologySpeakerHeadphone"
+
+KSNAME_WaveHdmi="WaveHdmi"
+KSNAME_TopologyHdmi= "TopologyHdmi"
+
+KSNAME_WaveSpdif="WaveSpdif"
+KSNAME_TopologySpdif= "TopologySpdif"
+
+KSNAME_WaveMicIn="WaveMicIn"
+KSNAME_TopologyMicIn="TopologyMicIn"
+
+KSNAME_WaveMicIn2="WaveMicIn2"
+KSNAME_TopologyMicIn2="TopologyMicIn2"
+
+KSNAME_WaveMicArray1="WaveMicArray1"
+KSNAME_TopologyMicArray1="TopologyMicArray1"
+
+KSNAME_WaveMicArray2="WaveMicArray2"
+KSNAME_TopologyMicArray2="TopologyMicArray2"
+
+KSNAME_WaveMicArray3="WaveMicArray3"
+KSNAME_TopologyMicArray3="TopologyMicArray3"
+
+KSNAME_WaveBthHfpSpeaker="WaveBthHfpSpeaker"
+KSNAME_TopologyBthHfpSpeaker="TopologyBthHfpSpeaker"
+
+KSNAME_WaveBthHfpMic="WaveBthHfpMic"
+KSNAME_TopologyBthHfpMic="TopologyBthHfpMic"
+
+KSNAME_WaveUsbHsSpeaker="WaveUsbHsSpeaker"
+KSNAME_TopologyUsbHsSpeaker="TopologyUsbHsSpeaker"
+
+KSNAME_WaveUsbHsMic="WaveUsbHsMic"
+KSNAME_TopologyUsbHsMic="TopologyUsbHsMic"
+
+Proxy.CLSID="{17CCA71B-ECD7-11D0-B908-00A0C9223196}"
+KSCATEGORY_AUDIO="{6994AD04-93EF-11D0-A3CC-00A0C9223196}"
+KSCATEGORY_RENDER="{65E8773E-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_CAPTURE="{65E8773D-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_REALTIME ="{EB115FFC-10C8-4964-831D-6DCB02E6F23F}"
+KSCATEGORY_TOPOLOGY = "{DDA54A40-1E4C-11D1-A050-405705C10000}"
+
+KSNODETYPE_ANY   = "{00000000-0000-0000-0000-000000000000}"
+
+PKEY_AudioEndpoint_Association					= "{1DA5D803-D492-4EDD-8C23-E0C0FFEE7F0E},2"
+PKEY_AudioEndpoint_Supports_EventDriven_Mode	= "{1DA5D803-D492-4EDD-8C23-E0C0FFEE7F0E},7"
+PKEY_AudioEndpoint_Default_VolumeInDb			= "{1DA5D803-D492-4EDD-8C23-E0C0FFEE7F0E},9"
+
+PKEY_FX_Association								= "{D04E05A6-594B-4FB6-A80D-01AF5EED7D1D},0"
+PKEY_FX_EndpointEffectClsid						= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},7"
+PKEY_FX_KeywordDetector_ModeEffectClsid			= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},9"
+
+; Driver developers would replace these CLSIDs with those of their own APOs
+FX_DISCOVER_EFFECTS_APO_CLSID					= "{889C03C8-ABAD-4004-BF0A-BC7BB825E166}"
+
+
+MEDIA_CATEGORIES = "MediaCategories"
+MicArray1CustomNameGUID		= {E832C713-2633-4359-953C-177A5506AFC1}
+MicInCustomNameGUID			= {4AA8A7A3-51AD-4040-BB0C-0E5B0C4AFDD6}
+MicIn2CustomNameGUID		= {574f0330-b39b-4897-bcf9-3725692ea79a}
+
+; Driver developers would replace this CLSID with their own keyword detector OEM adapter
+;KEYWORDDETECTORCONTOSOADAPTER_CLSID	= {6F7DBCC1-202E-498D-99C5-61C36C4EB2DC}
+;KEYWORDDETECTORCONTOSOADAPTER_CLSID2	= {207F3D0C-5C79-496F-A94C-D3D2934DBFA9}
+
+;Localizable
+
+;;;; These are the names shown in the GUI
+ProviderName     ="Cirrus Logic, Inc."
+MfgName          ="Cirrus Logic, Inc."
+CopyRight	     ="Copyright (c)2021, Cirrus Logic, Inc."
+DiskDescription  ="Cirrus Logic HD Audio Codec Installation Media"
+
+HDAudio.Cirrus_CONF_2820.DeviceDesc="Cirrus Audio Device (WDM)"
+CIRRUS_HDAudio.SvcDesc="Cirrus Audio Device (WDM)"
+WDM_MIDI="Virtual Audio Device (WDM) - Midi Device"
+
+;; friendly names
+CIRRUS.WaveSpeaker.szPname="AudioMiniport Wave Speaker"
+CIRRUS.TopologySpeaker.szPname="AudioMiniport Topology Speaker"
+
+CIRRUS.WaveSpeakerHeadphone.szPname="AudioMiniport Wave Speaker Headphone"
+CIRRUS.TopologySpeakerHeadphone.szPname="AudioMiniport Topology Speaker Headphone"
+
+CIRRUS.WaveMicIn.szPname="AudioMiniport Wave Microphone Front"
+CIRRUS.TopologyMicIn.szPname="AudioMiniport Topology Microphone Front"
+
+CIRRUS.WaveMicIn2.szPname="AudioMiniport Wave Headset In"
+CIRRUS.TopologyMicIn2.szPname="AudioMiniport Topology Headset In"
+
+CIRRUS.WaveMicArray1.szPname="AudioMiniport Wave Microphone Array - Front"
+CIRRUS.TopologyMicArray1.szPname="AudioMiniport Topology Microphone Array - Front"
+
+MicIn2CustomName= "Headset Microphone"
+MicInCustomName= "Digital Microphone"
+MicArray1CustomName= "Digital Microphone Array"
+
+HdAudioFunctionDriver.CS8409_10280Axx.DeviceDesc = "Cirrus Logic High Definition Audio"
+HdAudioFunctionDriver.CS8409_10138409l.DeviceDesc = "Cirrus Logic CDB42L42 Emulating Dell Cyborg"
+HdAudioFunctionDriver.CS8409_1013091B.DeviceDesc = "Cirrus Logic CDB35L51-FOUR (CS8409)"
+
+REG_SZ			= 0x00000000
+REG_BINARY		= 0x00000001
+REG_MULTI_SZ	= 0x00010000
+REG_DWORD		= 0x00010001
+REG_EXPAND_SZ	= 0x00020000

@@ -1,0 +1,52 @@
+[Version]
+Signature   = "$Windows NT$"
+Class       = Extension
+ClassGuid   = {e2f84ce7-8efa-411c-aa69-97454ca4cb57}
+ExtensionId = {9fdb09a7-0cb7-4896-9028-7ea63dcb8783}
+Provider    = Intel(R) Corporation
+CatalogFile = IntcOED_OemLibPath.cat
+DriverVer = 01/12/2023,11.1.2.1
+PnPLockDown = 1
+
+[MUP.AddReg]
+HKCR,"Dell\MUP\{9fdb09a7-0cb7-4896-9028-7ea63dcb8783}\", "Version", 0, "11.1.2.1"
+HKCR,"Dell\MUP\{9fdb09a7-0cb7-4896-9028-7ea63dcb8783}\", "DisplayName", 0, "Intel OED Extension LibPath (by Cirrus Logic)"
+
+[ControlFlags]
+ExcludeFromSelect = *
+
+[DestinationDirs]
+DefaultDestDir = 13
+IntcOEDExt.CopyLibFiles = 13
+
+[SourceDisksNames]
+1 = %DiskId1%
+
+[SourceDisksFiles]
+cl_ma11_lib_tgl.bin=1
+
+[Manufacturer]
+Intel(R) Corporation = Intel, NTAMD64.10.0...17763
+
+[Intel.NTAMD64.10.0...17763]
+; Warlock models enumerated by INTELAUDIO
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_A0C8&VEN_8086&DEV_0222&SUBSYS_0BB21028	; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_A0C8&VEN_8086&DEV_0222&SUBSYS_0BB31028	; Warlock MLK V3 14 TGL-U Single Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_A0C8&VEN_8086&DEV_0222&SUBSYS_0BB41028	; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_A0C8&VEN_8086&DEV_0222&SUBSYS_0BB51028	; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_A0C8&VEN_8086&DEV_0222&SUBSYS_0BB61028	; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+
+[IntcOEDExt]
+AddReg    = IntcOEDExt.AddReg
+CopyFiles = IntcOEDExt.CopyLibFiles
+
+[IntcOEDExt.AddReg]
+HKR,Parameters,OemLibPath,,%13%
+
+[IntcOEDExt.CopyLibFiles]
+cl_ma11_lib_tgl.bin
+
+[Strings]
+OrganizationName = "Cirrus Logic"
+DiskId1 = "Intel® Smart Sound Technology (Intel® SST) OED Libraries Extension. Installation Disk"
+IntcOEDExt.Description = "Intel® Smart Sound Technology (Intel® SST) OED Libraries Extension by Cirrus Logic"

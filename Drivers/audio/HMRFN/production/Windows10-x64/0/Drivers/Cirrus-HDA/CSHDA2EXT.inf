@@ -1,0 +1,397 @@
+;; Copyright (c) 2021,2022 Cirrus Logic, Inc and
+;; Cirrus Logic International Semiconductor Ltd.  All rights reserved.
+;;
+;; This software as well as any related documentation is furnished under
+;; license and may only be used or copied in accordance with the terms of the
+;; license.  The information in this file is furnished for informational use
+;; only, is subject to change without notice, and should not be construed as
+;; a commitment by Cirrus Logic.  Cirrus Logic assumes no responsibility or
+;; liability for any errors or inaccuracies that may appear in this document
+;; or any software that may be provided in association with this document.
+;;
+;; Except as permitted by such license, no part of this document may be
+;; reproduced, stored in a retrieval system, or transmitted in any form or by
+;; any means without the express written consent of Cirrus Logic.
+;;
+;; Warning
+;;    This software is specifically written for Cirrus Logic devices.
+;;    It may not be used with other devices.
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = Extension
+ClassGuid   = {e2f84ce7-8efa-411c-aa69-97454ca4cb57}
+Provider    = %OrganizationName%
+ExtensionId = {999D3AB0-B32B-4FCC-9261-60B6E53B6945}
+DriverVer = 01/24/2023,10.0.7.53
+CatalogFile = CSHDA2.CAT
+PnpLockDown = 1
+
+[Manufacturer]
+%Waves% = DeviceExtensions,NTamd64
+
+[DeviceExtensions.NTamd64]
+
+; CDB
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10138409	; CDB
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_1013091B	; CDB
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_1013091B	; CDB
+
+; Legacy Warlock TGL (using Waves MA10) is no longer supported by this INF.
+; Warlock models enumerated by HDAUDIO
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AD9	; Warlock N3 15 TGL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADA	; Warlock N3 15 ICL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADB	; Warlock V3 15 TGL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADC	; Warlock V3 15 ICL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF4	; Warlock N3 15 AMD
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF5	; Warlock V3 15 AMD
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5	; Warlock N3 15 TGL-U Nuvoton EC
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6	; Warlock V3 15 TGL-U Nuvoton EC
+; Warlock models enumerated by INTELAUDIO
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AD9	; Warlock N3 15 TGL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADA	; Warlock N3 15 ICL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADB	; Warlock V3 15 TGL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADC	; Warlock V3 15 ICL
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5	; Warlock N3 15 TGL-U Nuvoton EC
+;%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6	; Warlock V3 15 TGL-U Nuvoton EC
+
+; Cyborg models enumerated by HDAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADF	; Cyborg N 14 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE0	; Cyborg N 15 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE1	; Cyborg V 14 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE2	; Cyborg V 15 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE9	; Cyborg N 14 AMD
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEA	; Cyborg N 15 AMD
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEB	; Cyborg V 14 AMD
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEC	; Cyborg V 15 AMD
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AED	; Cyborg N 14 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEE	; Cyborg N 15 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEF	; Cyborg V 14 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF0	; Cyborg V 15 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1C	; Cyborg N 14 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1D	; Cyborg N 15 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1E	; Cyborg V 14 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1F	; Cyborg V 15 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B30	; Cyborg N 14 TGL H35 (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B31	; Cyborg N 15 TGL H35 (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B32	; Cyborg V 14 TGL H35 (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B33	; Cyborg V 15 TGL H35 (2nd PD)
+
+; Cyborg models enumerated by INTELAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280ADF	; Cyborg N 14 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE0	; Cyborg N 15 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE1	; Cyborg V 14 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE2	; Cyborg V 15 TGL
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AED	; Cyborg N 14 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEE	; Cyborg N 15 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AEF	; Cyborg V 14 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AF0	; Cyborg V 15 TGL H35
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1C	; Cyborg N 14 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1D	; Cyborg N 15 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1E	; Cyborg V 14 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B1F	; Cyborg V 15 TGL (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B30	; Cyborg N 14 TGL H35 (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B31	; Cyborg N 15 TGL H35 (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B32	; Cyborg V 14 TGL H35 (2nd PD)
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B33	; Cyborg V 15 TGL H35 (2nd PD)
+
+; Warlock MLK enumerated by HDAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B92		; Warlock MLK N3 15 ADL Single Mic
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B93		; Warlock MLK N3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B94		; Warlock MLK V3 15 ADL Single Mic
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B95		; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B96		; Warlock MLK V3 14 ADL Single Mic
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B97		; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB2		; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB3		; Warlock MLK V3 14 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB4		; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5		; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6		; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB8		; Warlock MLK N3 15 ADL Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB9		; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBA		; Warlock MLK V3 15 ADL Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBB		; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBC		; Warlock MLK V3 14 ADL Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBD		; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+
+; Warlock MLK enumerated by INTELAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B92	; Warlock MLK N3 15 ADL Single Mic
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B93	; Warlock MLK N3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B94	; Warlock MLK V3 15 ADL Single Mic
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B95	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B96	; Warlock MLK V3 14 ADL Single Mic
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B97	; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB2	; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB3	; Warlock MLK V3 14 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB4	; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB5	; Warlock MLK N3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB6	; Warlock MLK V3 15 TGL-U Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB8	; Warlock MLK N3 15 ADL Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB9	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBA	; Warlock MLK V3 15 ADL Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBB	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBC	; Warlock MLK V3 14 ADL Single Mic Smart Amp
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBD	; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+
+; Odin models enumerated by HDAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA8		; Odin N 14 ADL-P U15/U28
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAA		; Odin N 16 ADL-P U
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAE		; Odin V 16 ADL-P U
+
+; Odin models enumerated by INTELAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA8	; Odin N 14 ADL-P U15/U28
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAA	; Odin N 16 ADL-P U
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAE	; Odin V 16 ADL-P U
+
+; Antman models enumerated by HDAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA5		; Antman N 14 Intel ADL-P U
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA6		; Antman N 16 Intel ADL-P U
+
+; Antman models enumerated by INTELAUDIO
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA5	; Antman N 14 Intel ADL-P U
+%Device.ExtensionDesc% = DeviceExtension_Install_MA11_HSBC, INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA6	; Antman N 16 Intel ADL-P U
+
+;; **********************************************************
+
+;; MA11 endpoint APO placement.
+;; See "Waves Dell Implementation Guide.pdf" section 1.2.3. We adopt the Placement_Render_DSP configuration.
+[DeviceExtension_Install_MA11_HSBC]
+Needs=DeviceExtension_Install_WavesEndpoints
+
+[DeviceExtension_Install_MA11_HSBC.Components]
+Needs=DeviceExtension_Install_HSBC.Components
+
+[DeviceExtension_Install_MA11_HSBC.Interfaces]
+Needs=DeviceExtension_Install_MA11Endpoints.Interfaces
+
+;; **********************************************************
+
+;[DeviceExtension_Install_HSBC]
+
+[DeviceExtension_Install_HSBC.Components]
+AddComponent=HeadsetButtonComponent,,HSBComponentInstall
+
+[HSBComponentInstall]
+ComponentIDs=VEN_CSC&HID_9010
+Description=Headset Button Component
+
+;; **********************************************************
+
+[DeviceExtension_Install_WavesEndpoints]
+AddReg=CirrusExt.AddReg
+
+[CirrusExt.AddReg]
+HKCR,Dell\MUP\{999D3AB0-B32B-4FCC-9261-60B6E53B6945}\,Version,0x00000000,"10.0.7.53"
+HKCR,Dell\MUP\{999D3AB0-B32B-4FCC-9261-60B6E53B6945}\,DisplayName,0x00000000,"Cirrus APO Extension"
+
+[DeviceExtension_Install_WavesEndpoints.HW]
+;;AddReg = FriendlyName.AddReg
+
+;;[FriendlyName.AddReg]
+;;HKR,,FriendlyName,,%ExtendedFriendlyName%
+
+[DeviceExtension_Install_MA11Endpoints.Interfaces]
+;; !!! need to add line out endpoint to miniport driver in order to add line out support for Dolphin
+;;AddInterface=%KSCATEGORY_AUDIO%,		%KSNAME_eLineOutTopo%,				Cirrus.I.WavesSpeakerAPO
+;;AddInterface=%KSCATEGORY_TOPOLOGY%,	%KSNAME_eLineOutTopo%,				Cirrus.I.WavesSpeakerAPO
+
+AddInterface=%KSCATEGORY_AUDIO%,		%KSNAME_TopologySpeaker%,			Cirrus.I.WavesMA11_Render_DSP_Speaker
+AddInterface=%KSCATEGORY_TOPOLOGY%,		%KSNAME_TopologySpeaker%,			Cirrus.I.WavesMA11_Render_DSP_Speaker
+
+AddInterface=%KSCATEGORY_AUDIO%,		%KSNAME_TopologySpeakerHeadphone%,	Cirrus.I.WavesMA11_Render_DSP_Headphone
+AddInterface=%KSCATEGORY_TOPOLOGY%,		%KSNAME_TopologySpeakerHeadphone%,	Cirrus.I.WavesMA11_Render_DSP_Headphone
+
+;; Headset mic mono (Cyborg and Warlock) (analog mic connected to Reed)
+AddInterface=%KSCATEGORY_AUDIO%,		%KSNAME_TopologyMicIn2%,			Cirrus.I.WavesMA11_CaptureAPO
+AddInterface=%KSCATEGORY_TOPOLOGY%,		%KSNAME_TopologyMicIn2%,			Cirrus.I.WavesMA11_CaptureAPO
+
+;; Bezel mic mono (or stereo not array) (Warlock, since DMic connected to codec)
+AddInterface=%KSCATEGORY_AUDIO%,		%KSNAME_TopologyMicIn%,				Cirrus.I.WavesMA11_CaptureAPO
+AddInterface=%KSCATEGORY_TOPOLOGY%,		%KSNAME_TopologyMicIn%,				Cirrus.I.WavesMA11_CaptureAPO
+
+;; Bezel 2-mic array (Cyborg, Dmics connected to codec)
+AddInterface=%KSCATEGORY_AUDIO%,		%KSNAME_TopologyMicArray1%,			Cirrus.I.WavesMA11_Capture2APO
+AddInterface=%KSCATEGORY_TOPOLOGY%,		%KSNAME_TopologyMicArray1%,			Cirrus.I.WavesMA11_Capture2APO
+
+;-------------------------------------------------------------------------------------------------------------------------------------
+; MA11 specific settings. The following configurations are derived from Dell Waves Implementation Guide.
+;-------------------------------------------------------------------------------------------------------------------------------------
+;----------------------------------- mono or non-array 2-ch mic in bezel or mono analog mic in headset -------------------------------
+[Cirrus.I.WavesMA11_CaptureAPO]
+AddReg = Cirrus.I.WavesMA11_CaptureAPO.AddReg
+
+[Cirrus.I.WavesMA11_CaptureAPO.AddReg]
+HKR,FX\0,%PKEY_ItemNameDisplay%,,"eHSMicInTopo"
+HKR,FX\0,%PKEY_FX_Association%,,%KSNODETYPE_ANY%
+;;HKR,FX\0,%DelInterfaceKey%,%REG_MULTI_SZ%,%PKEY_FX_PreMixEffectClsid%,%PKEY_FX_UserInterfaceClsid%,%PKEY_FX_StreamEffectClsid%,%PKEY_FX_ModeEffectClsid%,%PKEY_FX_EndpointEffectClsid%,%PKEY_FX_KeywordDetector_StreamEffectClsid%,%PKEY_FX_KeywordDetector_ModeEffectClsid%,%PKEY_FX_KeywordDetector_EndpointEffectClsid%
+HKR,FX\0,%PKEY_CompositeFX_ModeEffectClsid%,%REG_MULTI_SZ%,%WAVES_Capture_Main%
+HKR,FX\0,%PKEY_CompositeFX_EndpointEffectClsid%,%REG_MULTI_SZ%,%WAVES_Capture_SfB%
+; Waves Capture Speech is incompatible with SWKWS.
+;HKR,FX\0,%PKEY_CompositeFX_KeywordDetector_ModeEffectClsid%,%REG_MULTI_SZ%,%WAVES_Capture_Speech%
+HKR,FX\0,%PKEY_SFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_EFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_KeywordDetector_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_BYPASS_TP_EFFECTS%,%REG_DWORD%,0x1
+
+;-------------------------------------Bezel 2-mic array (Cyborg, Dmics connected to codec)-------------------------------
+[Cirrus.I.WavesMA11_Capture2APO]  ;; 
+AddReg = Cirrus.I.WavesMA11_Capture2APO.AddReg
+
+[Cirrus.I.WavesMA11_Capture2APO.AddReg]
+HKR,FX\0,%PKEY_ItemNameDisplay%,,"eMicArray1Topo"   ;; This is the key that APO reads to determine endpoint.
+HKR,FX\0,%PKEY_BYPASS_TP_EFFECTS%,%REG_DWORD%,0x1
+;;HKR,FX\0,%DelInterfaceKey%,%REG_MULTI_SZ%,%PKEY_FX_PreMixEffectClsid%,%PKEY_FX_UserInterfaceClsid%,%PKEY_FX_StreamEffectClsid%,%PKEY_FX_ModeEffectClsid%,%PKEY_FX_EndpointEffectClsid%,%PKEY_FX_KeywordDetector_StreamEffectClsid%,%PKEY_FX_KeywordDetector_ModeEffectClsid%,%PKEY_FX_KeywordDetector_EndpointEffectClsid%
+HKR,FX\0,%PKEY_FX_Association%,,%KSNODETYPE_ANY%
+HKR,FX\0,%PKEY_CompositeFX_ModeEffectClsid%,%REG_MULTI_SZ%,%WAVES_Capture_Main%
+HKR,FX\0,%PKEY_CompositeFX_EndpointEffectClsid%,%REG_MULTI_SZ%,%WAVES_Capture_SfB%
+; Waves Capture Speech is incompatible with SWKWS.
+;HKR,FX\0,%PKEY_CompositeFX_KeywordDetector_ModeEffectClsid%,%REG_MULTI_SZ%,%WAVES_Capture_Speech%
+HKR,FX\0,%PKEY_SFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_EFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_KeywordDetector_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION%,%AUDIO_SIGNALPROCESSINGMODE_SPEECH%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+
+;-------------------------------------------------------------------------------------------------------
+[Cirrus.I.WavesMA11_Render_DSP_Speaker]
+AddReg = Cirrus.I.WavesMA11_Render_DSP_Speaker.AddReg
+
+[Cirrus.I.WavesMA11_Render_DSP_Speaker.AddReg]
+HKR,FX\0,%PKEY_ItemNameDisplay%,,"eSpeakerTopo" ;; this is the key that APO reads to determine endpoint
+;;HKR,FX\0,%DelInterfaceKey%,%REG_MULTI_SZ%,%PKEY_FX_PreMixEffectClsid%,%PKEY_FX_PostMixEffectClsid%,%PKEY_FX_UserInterfaceClsid%,%PKEY_FX_StreamEffectClsid%,%PKEY_FX_ModeEffectClsid%,%PKEY_FX_EndpointEffectClsid%,%PKEY_FX_Offload_StreamEffectClsid%,%PKEY_FX_Offload_ModeEffectClsid%
+HKR,FX\0,%PKEY_FX_Association%,,%KSNODETYPE_ANY%
+HKR,FX\0,%PKEY_CompositeFX_StreamEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_Nx%
+HKR,FX\0,%PKEY_CompositeFX_ModeEffectClsid%,%REG_MULTI_SZ%, %Waves_Render_NN%, %WAVES_Render_Main%
+HKR,FX\0,%PKEY_CompositeFX_EndpointEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_SpkrProtection%
+HKR,FX\0,%PKEY_CompositeFX_Offload_StreamEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_Nx%
+HKR,FX\0,%PKEY_CompositeFX_Offload_ModeEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_NN%, %WAVES_Render_Main%
+HKR,FX\0,%PKEY_SFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_NOTIFICATION%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_EFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_SFX_Offload_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_Offload_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_NOTIFICATION%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_BYPASS_TP_EFFECTS%,%REG_DWORD%,0x1
+
+;-------------------------------------------------------------------------------------------------------
+[Cirrus.I.WavesMA11_Render_DSP_Headphone]
+AddReg = Cirrus.I.WavesMA11_Render_DSP_Headphone.AddReg
+
+[Cirrus.I.WavesMA11_Render_DSP_Headphone.AddReg]
+HKR,FX\0,%PKEY_ItemNameDisplay%,,"eHeadphoneTopo" ;; this is the key that APO reads to determine endpoint
+;;HKR,FX\0,%DelInterfaceKey%,%REG_MULTI_SZ%,%PKEY_FX_PreMixEffectClsid%,%PKEY_FX_PostMixEffectClsid%,%PKEY_FX_UserInterfaceClsid%,%PKEY_FX_StreamEffectClsid%,%PKEY_FX_ModeEffectClsid%,%PKEY_FX_EndpointEffectClsid%,%PKEY_FX_Offload_StreamEffectClsid%,%PKEY_FX_Offload_ModeEffectClsid%
+HKR,FX\0,%PKEY_FX_Association%,,%KSNODETYPE_ANY%
+HKR,FX\0,%PKEY_CompositeFX_StreamEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_Nx%
+HKR,FX\0,%PKEY_CompositeFX_ModeEffectClsid%,%REG_MULTI_SZ%, %Waves_Render_NN%, %WAVES_Render_Main%
+HKR,FX\0,%PKEY_CompositeFX_EndpointEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_SpkrProtection%
+HKR,FX\0,%PKEY_CompositeFX_Offload_StreamEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_Nx%
+HKR,FX\0,%PKEY_CompositeFX_Offload_ModeEffectClsid%,%REG_MULTI_SZ%,%Waves_Render_NN%, %WAVES_Render_Main%
+HKR,FX\0,%PKEY_SFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_NOTIFICATION%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_EFX_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_SFX_Offload_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%, %AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_MFX_Offload_ProcessingModes_Supported_For_Streaming%,%REG_MULTI_SZ%,%AUDIO_SIGNALPROCESSINGMODE_DEFAULT%,%AUDIO_SIGNALPROCESSINGMODE_NOTIFICATION%,%AUDIO_SIGNALPROCESSINGMODE_RAW%
+HKR,FX\0,%PKEY_BYPASS_TP_EFFECTS%,%REG_DWORD%,0x1
+
+[Strings]
+MFX_FriendlyName = "eHeadphoneTopo"
+Waves                = "Waves"
+OrganizationName     = "Cirrus Logic, Inc."
+MfgName              = "Cirrus Logic, Inc."
+Device.ExtensionDesc = "Cirrus Logic HD Audio Extension"
+ExtendedFriendlyName = "Cirrus Logic HD Audio w/ Extension"
+PKEY_APO_SWFallback_ProcessingModes  = "{D3993A3F-99C2-4402-B5EC-A92A0367664B},13"
+
+PKEY_FX_Association										= "{D04E05A6-594B-4FB6-A80D-01AF5EED7D1D},0"
+PKEY_FX_PreMixEffectClsid								= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},1"
+PKEY_FX_PostMixEffectClsid								= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},2"
+PKEY_FX_UserInterfaceClsid								= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},3"
+PKEY_FX_StreamEffectClsid								= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},5"
+PKEY_FX_ModeEffectClsid									= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},6"
+PKEY_FX_EndpointEffectClsid								= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},7"
+PKEY_FX_KeywordDetector_StreamEffectClsid				= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},8"
+PKEY_FX_KeywordDetector_ModeEffectClsid					= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},9"
+PKEY_FX_KeywordDetector_EndpointEffectClsid				= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},10"
+PKEY_FX_Offload_StreamEffectClsid						= "{D04E05A6-594B-4FB6-A80D-01AF5EED7D1D},11"
+PKEY_FX_Offload_ModeEffectClsid							= "{D04E05A6-594B-4FB6-A80D-01AF5EED7D1D},12"
+PKEY_CompositeFX_StreamEffectClsid						= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},13"
+PKEY_CompositeFX_ModeEffectClsid						= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},14"
+PKEY_CompositeFX_EndpointEffectClsid					= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},15"
+PKEY_CompositeFX_KeywordDetector_StreamEffectClsid		= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},16"
+PKEY_CompositeFX_KeywordDetector_ModeEffectClsid		= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},17"
+PKEY_CompositeFX_KeywordDetector_EndpointEffectClsid	= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},18"
+PKEY_CompositeFX_KeywordDetector_StreamEffectClsid_W    = "{D05E087D-1F27-461B-B229-66247FDCDE2C},16"
+PKEY_CompositeFX_KeywordDetector_ModeEffectClsid_W      = "{D05E087D-1F27-461B-B229-66247FDCDE2C},17"
+PKEY_CompositeFX_KeywordDetector_EndpointEffectClsid_W  = "{D05E087D-1F27-461B-B229-66247FDCDE2C},18"
+PKEY_CompositeFX_Offload_StreamEffectClsid				= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},19"
+PKEY_CompositeFX_Offload_ModeEffectClsid				= "{D04E05A6-594B-4fb6-A80D-01AF5EED7D1D},20"
+
+PKEY_SFX_ProcessingModes_Supported_For_Streaming					= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},5"
+PKEY_MFX_ProcessingModes_Supported_For_Streaming					= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},6"
+PKEY_EFX_ProcessingModes_Supported_For_Streaming					= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},7"
+PKEY_SFX_KeywordDetector_ProcessingModes_Supported_For_Streaming	= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},8"
+PKEY_MFX_KeywordDetector_ProcessingModes_Supported_For_Streaming	= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},9"
+PKEY_EFX_KeywordDetector_ProcessingModes_Supported_For_Streaming	= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},10"
+PKEY_SFX_Offload_ProcessingModes_Supported_For_Streaming			= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},11"
+PKEY_MFX_Offload_ProcessingModes_Supported_For_Streaming			= "{D3993A3F-99C2-4402-B5EC-A92A0367664B},12"
+
+
+PKEY_ItemNameDisplay         = "{B725F130-47EF-101A-A5F1-02608C9EEBAC},10"
+PKEY_BYPASS_TP_EFFECTS       = "{0F8412D3-DC5C-4DB3-B174-DC47A859435C},0"
+DelInterfaceKey              = "DelInterfaceKey"
+PKEY_Cirrus_FX_Topology_Name = "{C00953EE-4548-43B2-B5B5-17EE20C0D34F},1"
+
+KSNAME_eLineOutWave				= "eLineOutWave"	; non-localizable   ;; minipair topology/wave needs to be added to common.cpp
+KSNAME_eLineOutTopo				= "eLineOutTopo"	; non-localizable
+
+KSNAME_WaveSpeaker				="WaveSpeaker"
+KSNAME_TopologySpeaker			="TopologySpeaker"
+
+KSNAME_WaveSpeakerHeadphone		="WaveSpeakerHeadphone"
+KSNAME_TopologySpeakerHeadphone	="TopologySpeakerHeadphone"
+
+KSNAME_WaveMicIn				="WaveMicIn"
+KSNAME_TopologyMicIn			="TopologyMicIn"
+
+KSNAME_WaveMicIn2				="WaveMicIn2"
+KSNAME_TopologyMicIn2			="TopologyMicIn2"
+
+KSNAME_WaveMicArray1			="WaveMicArray1"
+KSNAME_TopologyMicArray1		="TopologyMicArray1"
+
+Waves_Render_Nx                   = "{771023D7-C4E1-434D-8ABE-4328F62F48B8}"
+Waves_Render_NN                   = "{77106a6e-13e4-4073-b651-1bf52d427460}"
+Waves_Render_Main                 = "{77100EA2-B92B-4E94-9542-C6DC520D2E28}"
+Waves_Render_SpkrProtection       = "{771010BD-09E1-49A8-8346-D45F5A8D986E}"
+Waves_Capture_Main                = "{441007FE-74DC-4C3D-805C-0DD700DB27DC}"
+Waves_Capture_SfB                 = "{441010AF-9AE8-4032-A960-8075A35A2AA6}"
+Waves_Capture_Speech			  =	"{44102b4d-d00d-4b6a-b528-f96107203b77}"
+
+;; definitions borrowed from ksmedia.h
+AUDIO_SIGNALPROCESSINGMODE_RAW              = "{9E90EA20-B493-4FD1-A1A8-7E1361A956CF}"
+AUDIO_SIGNALPROCESSINGMODE_DEFAULT			= "{C18E2F7E-933D-4965-B7D1-1EEF228D2AF3}"
+AUDIO_SIGNALPROCESSINGMODE_SPEECH			= "{FC1CFC9B-B9D6-4CFA-B5E0-4BB2166878B2}"
+AUDIO_SIGNALPROCESSINGMODE_COMMUNICATION	= "{98951333-B9CD-48B1-A0A3-FF40682D73F7}"
+AUDIO_SIGNALPROCESSINGMODE_MEDIA			= "{4780004E-7133-41D8-8C74-660DADD2C0EE}"
+AUDIO_SIGNALPROCESSINGMODE_MOVIE			= "{B26FEB0D-EC94-477C-9494-D1AB8E753F6E}"
+AUDIO_SIGNALPROCESSINGMODE_NOTIFICATION		= "{9CF2A70B-F377-403B-BD6B-360863E0355C}"
+
+KSNODETYPE_ANY = "{00000000-0000-0000-0000-000000000000}"
+
+KSCATEGORY_AUDIO    = "{6994AD04-93EF-11D0-A3CC-00A0C9223196}"
+KSCATEGORY_RENDER   = "{65E8773E-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_CAPTURE  = "{65E8773D-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_TOPOLOGY = "{DDA54A40-1E4C-11D1-A050-405705C10000}"
+KSCATEGORY_REALTIME = "{EB115FFC-10C8-4964-831D-6DCB02E6F23F}"
+
+REG_SZ			= 0x00000000
+REG_BINARY		= 0x00000001
+REG_MULTI_SZ	= 0x00010000
+REG_DWORD		= 0x00010001
+REG_EXPAND_SZ	= 0x00020000
+
+;;**** INF Section Containing AddReg Directive	Registry Key Referenced by HKR ****
+;; 	INF DDInstall section					The device's software key
+;; 	INF DDInstall.HW section				The device's hardware key
+;; 	INF [service-install-section] section	The Services key
+;; 	INF [event-log-install] section			The EventLog key
+;; 	INF [add-interface-section] section		The device interface's registry key

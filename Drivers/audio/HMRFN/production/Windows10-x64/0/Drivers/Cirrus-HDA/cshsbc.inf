@@ -1,0 +1,120 @@
+;/*++
+;
+;Copyright (c) Cirrus Logic, Inc.  All rights reserved.
+;
+;   THIS CODE AND INFORMATION IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY
+;   KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+;   IMPLIED WARRANTIES OF MERCHANTABILITY AND/OR FITNESS FOR A PARTICULAR
+;   PURPOSE.
+;
+;Module Name:
+;
+;    cshsbc.inf
+;
+;Abstract:
+;
+;    Setup Information for Cirrus Headset Button Component's Driver
+;
+;--*/
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=SoftwareComponent
+ClassGuid={5c4c3332-344d-483c-8739-259e934c9cc8}
+Provider=%ManufacturerName%
+CatalogFile=cshsbc.cat
+DriverVer = 11/05/2021,0.99.1.10
+PnpLockDown=1
+
+[DestinationDirs]
+DefaultDestDir = 12
+cshsbc_Device_CoInstaller_CopyFiles = 11
+
+; ================= Class section =====================
+
+;[ClassInstall32]
+;Addreg=SampleClassReg
+
+;[SampleClassReg]
+;HKR,,,0,%ClassName%
+;HKR,,Icon,,-5
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+cshsbc.sys  = 1,,
+;
+
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%ManufacturerName%=Standard,NTamd64
+
+[Standard.NTamd64]
+%cshsbc.DeviceDesc%=cshsbc_Device, SWC\VEN_CSC&HID_9010 ; Custom HW ID
+
+[cshsbc_Device.NT]
+CopyFiles=Drivers_Dir
+AddReg=cshsbc_Device_Params.NT.AddReg
+
+[cshsbc_Device.NT.HW]
+AddReg = VHF_Inst.NT.HW.AddReg
+
+[VHF_Inst.NT.HW.AddReg]
+HKR,,"LowerFilters",0x00010000,"vhf"
+
+[cshsbc_Device_Params.NT.AddReg]
+HKR,"Params\\NormalPressDurationMs","Min",0x00010001,250
+HKR,"Params\\NormalPressDurationMs","Max",0x00010001,750
+HKR,"Params\\NormalPressDurationMs","Default",0x00010001,400
+HKR,"Params\\DoublePressDurationMs","Min",0x00010001,50
+HKR,"Params\\DoublePressDurationMs","Max",0x00010001,200
+HKR,"Params\\DoublePressDurationMs","Default",0x00010001,150
+
+[Drivers_Dir]
+cshsbc.sys
+
+;-------------- Service installation
+[cshsbc_Device.NT.Services]
+AddService = cshsbc,%SPSVCINST_ASSOCSERVICE%, cshsbc_Service_Inst
+
+; -------------- cshsbc driver install sections
+[cshsbc_Service_Inst]
+DisplayName    = %cshsbc.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %12%\cshsbc.sys
+
+;
+;--- cshsbc_Device Coinstaller installation ------
+;
+
+[cshsbc_Device.NT.CoInstallers]
+AddReg=cshsbc_Device_CoInstaller_AddReg
+CopyFiles=cshsbc_Device_CoInstaller_CopyFiles
+
+[cshsbc_Device_CoInstaller_AddReg]
+;
+
+
+[cshsbc_Device_CoInstaller_CopyFiles]
+;
+
+
+[cshsbc_Device.NT.Wdf]
+KmdfService =  cshsbc, cshsbc_wdfsect
+[cshsbc_wdfsect]
+KmdfLibraryVersion = 1.15
+
+[Strings]
+SPSVCINST_ASSOCSERVICE= 0x00000002
+ManufacturerName="Cirrus Logic, Inc."
+;ClassName="Samples" ; TODO: edit ClassName
+DiskName = "cshsbc Installation Disk"
+cshsbc.DeviceDesc = "cshsbc Device"
+cshsbc.SVCDESC = "cshsbc Service"

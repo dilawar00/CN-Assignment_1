@@ -1,0 +1,332 @@
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = Extension
+ClassGuid   = {e2f84ce7-8efa-411c-aa69-97454ca4cb57}
+Provider    = %OEM%
+ExtensionId = {3ED78669-04CF-413C-A8DF-553436CEA20F}
+DriverVer   = 01/12/2023,1.8.2.189
+CatalogFile = DellAudioExtWaves.cat
+
+[SourceDisksNames]
+222 = %DiskId1%
+
+[SourceDisksFiles]
+MaxxAudio_Data.cab=222
+
+[DestinationDirs]
+MaxxAudio.CopyList = 12 ; %windir%\system32
+
+[MaxxAudio.CopyList]
+MaxxAudio_Data.cab
+ 
+[Manufacturer]
+%OEM% = DeviceExtensions,NTamd64
+
+[DeviceExtensions.NTamd64]
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE0
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA5
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA6
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA8
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAA
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAE
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BD4
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BD5
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BD6
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BD7
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BD8
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280C43
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280C50
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280C51
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280AE8
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B39
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B3D
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B65
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B66
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B67
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B68
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B69
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B6A
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B6E
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B6F
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B70
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BA7
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BAD
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280AC5
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280AC6
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BC6
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BC7
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BC8
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BC9
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BD4
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BD5
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BD6
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BD7
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BD8
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B81
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B82
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B83
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B19
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B36
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B37
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B38
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3A
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3B
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3C
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3E
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3F
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B46
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B47
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B48
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B4A
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B6B
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B6C
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B6D
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B71
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B75
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B76
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B77
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B78
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B79
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B7A
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B7B
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B7C
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B7D
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B7E
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B7F
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B9F
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BA0
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BA1
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BA2
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BA3
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BA4
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BA9
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BAB
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BAC
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BAF
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BC4
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BC5
+%Device.ExtensionDesc% = DeviceExtension_Install,HDAUDIO\FUNC_01&VEN_10EC&DEV_1220&SUBSYS_10280BC0
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0AF31028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0AFE1028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0AFF1028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B141028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B341028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B491028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_72708086
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51CA&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0C101028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51CC&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B141028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51CC&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B341028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\CTLR_DEV_51CC&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B491028
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280AE0
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B92
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B93
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B94
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B95
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B96
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280B97
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA5
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA6
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BA8
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAA
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BAE
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB2
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB3
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB4
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB8
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BB9
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBA
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBB
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBC
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_1013&DEV_8409&SUBSYS_10280BBD
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B39
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B3D
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B65
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B66
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B67
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B68
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B69
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B6A
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BA7
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BAD
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BDC
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280BE2
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B80
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B81
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B82
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B19
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B36
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B37
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3A
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3B
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3C
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3E
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B3F
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B4A
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B71
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B75
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B76
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B77
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B78
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B79
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B7A
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BA9
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BAB
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BAC
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BAF
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BC4
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BC5
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10281053
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_12345678
+%Device.ExtensionDesc% = DeviceExtension_Install,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0298&SUBSYS_10280905&REV_1001
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B04
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B05
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B06
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B07
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B08
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B0E
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B0F
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B10
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B40
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B41
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B42
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B43
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B44
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B45
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B84
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B85
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B86
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B87
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BB0
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BB1
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BC1
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280A3A
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280A3C
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280A58
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280AA6
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280AC1
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280AC2
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280AC3
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280AC4
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280ACB
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280ACC
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280A46
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B15
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B16
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B17
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B18
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B09
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0A
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0B
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0C
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0D
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B1A
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B2A
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B2B
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B02
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,HDAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B03
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_43C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0A321028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_43C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0A5B1028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B001028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B011028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B111028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B121028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B291028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_51C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B8C1028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_51CC&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0B8C1028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_A0C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0A321028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\CTLR_DEV_A0C8&LINKTYPE_05&DEVTYPE_05&VEN_8086&DEV_AE35&SUBSYS_0A5B1028
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280A20
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280A22
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B04
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B05
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B06
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B07
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B08
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B0E
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B0F
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B10
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B40
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B41
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B42
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B43
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B44
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280B45
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BB0
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BB1
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BC1
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BC2
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0236&SUBSYS_10280BC3
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0256&SUBSYS_10280A58
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280A46
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B15
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B16
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B17
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0274&SUBSYS_10280B18
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B09
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0A
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0B
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0C
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B0D
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B1A
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B2A
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0289&SUBSYS_10280B2B
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280A42
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B02
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280B03
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10280BB7
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,INTELAUDIO\FUNC_01&VEN_10EC&DEV_0295&SUBSYS_10281053
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,USB\VID_0BDA&PID_4C54&MI_00
+%Device.ExtensionDesc% = DeviceExtension_Install_DO,USB\VID_0BDA&PID_4C55&MI_00
+
+
+[DeviceExtension_Install]
+CopyFiles = MaxxAudio.CopyList
+AddReg    = WavesExt.AddReg
+
+[DeviceExtension_Install.Components]
+AddComponent = WavesAPO,,WavesAPO_Install
+
+[WavesAPO_Install]
+ComponentIDs = VEN_WAVES&AID_MA11
+Description = "Waves Audio Effects Component"
+Capabilities = 0x00000008
+
+[DeviceExtension_Install_DO]
+CopyFiles = MaxxAudio.CopyList
+AddReg    = WavesExt.AddReg
+
+[DeviceExtension_Install_DO.Components]
+AddComponent = WavesAPO,,WavesAPO_Install_DO
+
+[WavesAPO_Install_DO]
+ComponentIDs = VEN_WAVES&AID_MA11_DO
+Description = "Waves Audio Effects Component for DO"
+Capabilities = 0x00000008
+
+[DeviceExtension_Install_NextGen]
+CopyFiles = MaxxAudio.CopyList
+AddReg    = WavesExt.AddReg
+
+[DeviceExtension_Install_NextGen.Components]
+AddComponent = WavesAPO,,WavesAPO_Install_NextGen
+
+[WavesAPO_Install_NextGen]
+ComponentIDs = VEN_WAVES&AID_MA11_NextGen
+Description = "Waves Audio Effects Component for NextGen"
+Capabilities = 0x00000008
+
+[WavesExt.AddReg]
+HKCR,Dell\MUP\{3ED78669-04CF-413C-A8DF-553436CEA20F}\,Version,0x00000000,"1.8.2.189"
+HKCR,Dell\MUP\{3ED78669-04CF-413C-A8DF-553436CEA20F}\,DisplayName,0x00000000,"Waves Audio Device Extension"
+
+[Strings]
+OEM                  = "Dell"
+Waves                = "Waves"
+Device.ExtensionDesc = "Dell Device Extension"
+DiskId1              = "Dell Audio Device Extension Installation Disk (Waves)"
+
+KSNODETYPE_ANY 		 	= "{00000000-0000-0000-0000-000000000000}"
+PKEY_SpeechFxReportingMode 	= "{22222275-0ce8-4e8c-bd81-488056805cba},2"
+
+REG_MULTI_SZ_APPEND 	= 0x00010008
+REG_DWORD 				= 0x00010001
