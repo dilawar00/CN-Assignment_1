@@ -1,0 +1,68 @@
+[Version]
+Signature   = "$Windows NT$"
+Class       = Extension
+ClassGuid   = {e2f84ce7-8efa-411c-aa69-97454ca4cb57}
+ExtensionId = {99a1bb37-f319-4947-885b-1f7463f11c63}
+Provider    = Intel(R) Corporation
+CatalogFile = IntcOED_OemLibPath.cat
+DriverVer = 01/12/2023,11.1.2.1
+PnPLockDown = 1
+
+[MUP.AddReg]
+HKCR,"Dell\MUP\{99a1bb37-f319-4947-885b-1f7463f11c63}\", "Version", 0, "11.1.2.1"
+HKCR,"Dell\MUP\{99a1bb37-f319-4947-885b-1f7463f11c63}\", "DisplayName", 0, "Intel OED Extension LibPath (by Cirrus Logic)"
+
+[ControlFlags]
+ExcludeFromSelect = *
+
+[DestinationDirs]
+DefaultDestDir = 13
+IntcOEDExt.CopyLibFiles = 13
+
+[SourceDisksNames]
+1 = %DiskId1%
+
+[SourceDisksFiles]
+cl_ma11_lib_adl.bin=1
+
+[Manufacturer]
+Intel(R) Corporation = Intel, NTAMD64.10.0...17763
+
+[Intel.NTAMD64.10.0...17763]
+; Warlock MLK enumerated by INTELAUDIO
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0B921028	; Warlock MLK N3 15 ADL Single Mic
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0B931028	; Warlock MLK N3 15 ADL Dual Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0B941028	; Warlock MLK V3 15 ADL Single Mic
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0B951028	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0B961028	; Warlock MLK V3 14 ADL Single Mic
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0B971028	; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BB81028	; Warlock MLK N3 15 ADL Single Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BB91028	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BBA1028	; Warlock MLK V3 15 ADL Single Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BBB1028	; Warlock MLK V3 15 ADL Dual Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BBC1028	; Warlock MLK V3 14 ADL Single Mic Smart Amp
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BBD1028	; Warlock MLK V3 14 ADL Dual Mic Smart Amp
+
+; Odin models enumerated by INTELAUDIO
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BA81028	; Odin N 14 ADL-P U15/U28
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BAA1028	; Odin N 16 ADL-P U
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BAE1028	; Odin V 16 ADL-P U
+
+; Antman models enumerated by INTELAUDIO
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BA51028	; Antman N 14 Intel ADL-P U
+%IntcOEDExt.Description% = IntcOEDExt, INTELAUDIO\DSP_CTLR_DEV_51C8&VEN_8086&DEV_0222&SUBSYS_0BA61028	; Antman N 16 Intel ADL-P U
+
+[IntcOEDExt]
+AddReg    = IntcOEDExt.AddReg
+CopyFiles = IntcOEDExt.CopyLibFiles
+
+[IntcOEDExt.AddReg]
+HKR,Parameters,OemLibPath,,%13%
+
+[IntcOEDExt.CopyLibFiles]
+cl_ma11_lib_adl.bin
+
+[Strings]
+OrganizationName = "Cirrus Logic"
+DiskId1 = "Intel® Smart Sound Technology (Intel® SST) OED Libraries Extension. Installation Disk"
+IntcOEDExt.Description = "Intel® Smart Sound Technology (Intel® SST) OED Libraries Extension by Cirrus Logic"
