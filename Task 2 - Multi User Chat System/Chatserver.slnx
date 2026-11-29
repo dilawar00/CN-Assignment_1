@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ChatClient/ChatClient.vcxproj" Id="e0584253-6059-4ca3-90c7-cf8bca5d2ba2" />
+  <Project Path="Chatserver/Chatserver.vcxproj" Id="15116fcc-256a-48bc-86fe-7f19b50f3c6c" />
+</Solution>
