@@ -1,0 +1,20 @@
+# Visual Studio generated folders
+.vs/
+x64/
+x86/
+Debug/
+Release/
+
+# Visual Studio user settings
+*.user
+*.suo
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Python cache
+__pycache__/
+*.pyc
