@@ -1,0 +1,33 @@
+Task 6 test results
+===================
+Linux:   g++ 13.3, -std=c++17 -Wall -Wextra -Werror  -> 0 warnings
+Windows: MinGW-w64 g++ 13.2, -lws2_32                -> builds (compile check only)
+
+------------------------------------------------------------------
+Test 1: echo_server + echo_client
+------------------------------------------------------------------
+Client input:  hello world / second line / 123 456
+Client output:
+Connected. Type text. Press Ctrl+D (Linux) or Ctrl+Z then Enter (Windows) to stop.
+Echo: hello world
+Echo: second line
+Echo: 123 456
+
+Server console:
+Echo server on port 5000
+Client 127.0.0.1:57462 connected
+Client disconnected
+
+PASS: every line comes back unchanged.
+
+------------------------------------------------------------------
+Test 2: same server tested with nc
+------------------------------------------------------------------
+sent: raw via nc
+got:  raw via nc
+
+Server console:
+Client 127.0.0.1:57468 connected
+Client disconnected
+
+PASS: the server echoes raw bytes from a standard tool too.
