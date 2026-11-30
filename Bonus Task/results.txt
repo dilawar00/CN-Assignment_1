@@ -1,0 +1,46 @@
+Bonus test results (Linux, g++ 13.3)
+====================================
+
+====================================================================
+A) WEB SERVER - Slowloris (crash_webserver.py)  ->  WORKS
+====================================================================
+A normal request, then ONE slow connection, then a normal request again:
+
+    before:  HTTP 200 in 0.000470s
+    during:  HTTP 000 in 5.002943s   (000 + 5.0s = server hung, no reply)
+    after:   HTTP 200 in 0.000468s
+
+"during" is a real browser request made while the attacker holds a single slow
+connection. It got NO response: curl waited the full 5-second timeout and gave
+up (HTTP 000). The server was completely frozen by one connection.
+
+Attacker output (one connection, dribbling a header every 2 s):
+    [attacker] opening ONE slow connection to 127.0.0.1:8080
+    [attacker] dribbled header #1; server still stuck in handle_client()
+    [attacker] dribbled header #2; server still stuck in handle_client()
+    [attacker] dribbled header #3; server still stuck in handle_client()
+    ...
+
+Web server console:
+    Web server: http://localhost:8080/ (files from the folder "www")
+    127.0.0.1:40372 GET / -> 200          <- the "before" request
+    127.0.0.1:34480 GET / -> 200          <- the "after" request
+    (nothing logged for the victim request: the server never finished it)
+
+Conclusion: a single low-bandwidth connection denies service to everyone. When
+the attacker disconnects, the server recovers ("after" = 200).
+
+====================================================================
+B) DAYTIME SERVER - RST / SIGPIPE (crash_daytime.py)  ->  FAILS (server robust)
+====================================================================
+200 connections, each aborted with a TCP RST just before the server sends:
+
+    attacker: sent 200 reset connections
+    server:   196 x "Send failed: 104"      (104 = ECONNRESET, handled)
+    DAYTIME: still running after 200 RSTs -> attack FAILED (server robust)
+    daytime still replies: [Sun Jan 00 00:00:00 1900]
+
+The daytime server checks the send() return value, so a reset connection is just
+an error it logs and moves past. It does not crash. (The "1900" date is a
+separate, unrelated bug in the daytime server's Linux time code - it prints the
+wrong time on Linux, but does not crash.)
