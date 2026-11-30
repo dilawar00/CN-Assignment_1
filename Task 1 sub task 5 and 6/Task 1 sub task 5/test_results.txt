@@ -1,0 +1,35 @@
+Task 5 test results
+===================
+Linux:   g++ 13.3, -std=c++17 -Wall -Wextra -Werror  -> 0 warnings
+Windows: MinGW-w64 g++ 13.2, -lws2_32                -> builds (compile check only)
+
+------------------------------------------------------------------
+Test 1: daytime_server2 + daytime_client2
+------------------------------------------------------------------
+Client output:
+Sun Nov 29 20:39:03 2026
+
+(Real date at the time of the test: Sun Nov 29 20:39:03 2026 - they match.)
+
+Server console:
+Daytime server on port 1313
+Client 127.0.0.1:54130
+Client 127.0.0.1:54132
+
+------------------------------------------------------------------
+Test 2: same server tested with nc
+------------------------------------------------------------------
+nc got: Sun Nov 29 20:39:03 2026
+
+------------------------------------------------------------------
+Test 3: readable error when no server is running
+------------------------------------------------------------------
+(server stopped, then run the client)
+Error: connect: Connection refused
+(exit 1)
+
+This is the benefit of net.hpp: a text message instead of the raw number
+111 (Linux) / 10061 (Windows) that Tutorial 2 printed.
+
+PASS: the net.hpp versions reproduce Tutorials 1 and 2 with no #ifdef code,
+and show the correct time on Linux (the raw Tutorial 1 server does not).
